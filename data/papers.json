@@ -1,7 +1,32 @@
 {
-  "lastUpdated": "2026-11-26T09:19:06Z",
-  "totalResults": 866,
+  "lastUpdated": "2026-11-30T09:40:54Z",
+  "totalResults": 869,
   "papers": [
+    {
+      "id": "http://arxiv.org/abs/2611.36946v1",
+      "title": "MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services",
+      "authors": [
+        "Yingbin Mo",
+        "Wenjia Yi",
+        "Qihang Li",
+        "Peng Zhang",
+        "Xiuqi Zheng",
+        "Jialu Wang",
+        "Tao Feng",
+        "Qingsong Hua",
+        "Wei Lin"
+      ],
+      "affiliations": [],
+      "abstract": "One practical application of generative recommendation (GR) is in local lifestyle services, where user needs are closely tied to location and time. In this context, semantic identifiers (SIDs) must capture both behavioral and geographic relationships, while the generator must account for preferences and accessibility that vary by location and time. Therefore, we present MT-STAR, a spatio-temporally aware generative recommendation framework with three components. First, we construct a collaborative geospatial SID (CoGeo-SID), whose prefixes reflect both geographic proximity and relationships inferred from user interactions. Second, we design a progressive learning method that aligns new contextual tokens with domain-specific knowledge and enhances the generator's ability to perceive user interests. Third, we introduce beam-guided preference optimization (BGPO), which adjusts the relative ranking of candidates based on behavioral preferences while taking into account request-dependent spatiotemporal accessibility. Offline experiments show a 35.79% relative improvement in Order-Recall@30 over conventional dense retrieval. Incorporating the geographic penalty reduces the proportion of out-of-range candidates in the top 30 from 6.43% to 2.57%. In an online A/B test, MT-STAR achieves a 0.26% relative uplift in UV_CTCVR over the control group. MT-STAR has been fully deployed across Meituan's hotel business and now serves tens of millions of users.",
+      "published": "2026-11-27T06:00:17Z",
+      "updated": "2026-11-27T06:00:17Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2611.36946v1",
+      "absUrl": "https://arxiv.org/abs/2611.36946v1",
+      "industrySource": "Meituan"
+    },
     {
       "id": "http://arxiv.org/abs/2611.30839v1",
       "title": "SARA: An Auditor-in-the-Loop LLM Recommender for Sustainability Reports",
@@ -265,31 +290,54 @@
       "industrySource": "Meta"
     },
     {
-      "id": "http://arxiv.org/abs/2610.38378v2",
-      "title": "Towards Reliable, Scalable, and Value-Aligned Generative Recommendation for Large-Scale Advertising",
+      "id": "http://arxiv.org/abs/2611.37093v1",
+      "title": "Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation",
       "authors": [
-        "Yatong Xiao",
-        "Yibo Sheng",
-        "Lixiang Wang",
-        "Mingjie Sun",
-        "Yunhao Sha",
-        "Pengfei Zhang",
-        "Shengyu Wang",
-        "Peng Wang",
-        "Wenjin Wu",
-        "Peng Jiang"
+        "Katherine Tieu",
+        "Dongqi Fu",
+        "Si Zhang",
+        "Hanqing Zeng",
+        "Chenglin Wei",
+        "Yinglong Xia",
+        "Hong Li",
+        "Jingrui He"
       ],
       "affiliations": [],
-      "abstract": "Generative recommendation (GR) reformulates item retrieval as autoregressive generation of discrete semantic identifiers (SIDs), offering a unified paradigm for personalized recommendation. GR4AD, as an industrial generative recommendation framework, has greatly improved advertising revenue while enabling efficient real-time serving in Kuaishou. However, continued deployment has exposed three limitations: deterministic SID assignment remains sensitive to semantic boundaries; conventional backbone scaling provides diminishing revenue gains under strict serving constraints; and sequence-level value optimization provides limited credit assignment to intermediate SID decisions, causing likelihood-based beam search to prematurely prune potentially high-value candidates. We present GR4AD-X, which addresses these limitations through reliable SID construction, serving-efficient capacity scaling, and unified value alignment. Specifically, GR4AD-X improves SID reliability through Multi-Path assignment. It expands model capacity along multiple complementary dimensions rather than relying solely on wider or deeper backbones, achieving a better effectiveness-efficiency trade-off under strict serving constraints. Finally, Unified Value-Guided Generation and Discrimination (UniVGD) aligns generation with commercial value through prefix-level reward optimization, value-guided beam pruning, and discriminative reranking within a unified model. Large-scale online A/B tests on the Kuaishou advertising platform demonstrate that GR4AD-X achieves a cumulative revenue improvement of 3.07% over the deployed GR4AD baseline while satisfying strict latency and throughput constraints.",
-      "published": "2026-10-28T07:17:24Z",
-      "updated": "2026-10-30T06:17:19Z",
+      "abstract": "Generative recommendation represents items with hierarchical semantic IDs (SIDs) and casts next-item prediction as sequence generation. Autoregressive language models preserve the coarse-to-fine order imposed by residual quantization but apply the same causal factorization across the interaction sequence. Masked discrete diffusion enables bidirectional learning across items; however, independently masking SID components can expose a fine residual code while hiding its required coarse prefix. We introduce Hierarchy-Preserving Diffusion (HPD), a masked discrete diffusion language modeling formulation that separates two dependency levels: (1) Across SIDs, full self-attention captures relations across the interaction sequence. (2) Within each SID, prefix-independent masking restricts each corrupted sequence to an observed prefix followed by a masked suffix. HPD combines this corruption with a training pipeline that first optimizes new SID-token embeddings and output weights with a fixed backbone and then jointly optimizes all parameters. Catalog-constrained beam search decodes the target SID from coarse to fine. HPD requires no task-specific architectural changes. Across three domains, Industrial and Scientific, Office Products, and Baby Products, we compare Qwen3-8B/LLaDA-8B-Base and Qwen2.5-7B/Dream-7B-Base autoregressive/diffusion large language model (AR-LLM/dLLM) pairs. At the final checkpoint, HPD achieves higher Hit Rate and NDCG than its matched AR-LLM at every evaluated cutoff. In the 8B LLaDA comparison, HPD obtains the best or tied-best score across all 18 metric--domain combinations. Comparisons with standard MDLM and DiffGRM evaluate HPD against alternative masked discrete diffusion objectives. An ablation shows that the proposed HPD pipeline outperforms the SID-token-only variant on every metric for Dream-7B-Base on Industrial and Scientific and LLaDA-8B-Base on Baby Products.",
+      "published": "2026-11-27T08:50:14Z",
+      "updated": "2026-11-27T08:50:14Z",
       "categories": [
-        "cs.IR",
-        "cs.LG"
+        "cs.AI"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2610.38378v2",
-      "absUrl": "https://arxiv.org/abs/2610.38378v2",
-      "industrySource": "Kuaishou"
+      "pdfUrl": "https://arxiv.org/pdf/2611.37093v1",
+      "absUrl": "https://arxiv.org/abs/2611.37093v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.36031v1",
+      "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation",
+      "authors": [
+        "Yufei Ye",
+        "Jiaxin Deng",
+        "Xingmei Wang",
+        "Yingzhi He",
+        "Jian Liang",
+        "Ruiming Tang",
+        "Cheng Luo",
+        "Hao Wang",
+        "Defu Lian",
+        "Enhong Chen"
+      ],
+      "affiliations": [],
+      "abstract": "Large language models equipped with Semantic IDs have enabled LLM-based generative recommendation by formulating next-item prediction as autoregressive token generation. Recent systems have begun to introduce CoT-style rationales into training, yet at the SFT stage their reasoning mode often lags behind direct prediction. We identify three causes: target-exposed CoT synthesis produces post-hoc rationales that are hard for the student to reproduce at inference; text-level CoT filters poorly reflect recommendation quality; and standard SFT dilutes supervision on the final target SID with long rationale tokens. We propose R$^2$-SFT, a reasoning-enhanced SFT framework for recommendation foundation models. R$^2$-SFT first synthesizes target-blind rationales from user history only, then uses a warm-up recommender as a SID-perplexity scorer to select rationales under a criterion aligned with the recommendation objective, and finally adds a target-aware loss that strengthens supervision on the recommended SID. Extensive experiments on RecIF-Bench demonstrate that R$^2$-SFT consistently enables reasoning-mode recommendation to surpass its non-reasoning counterpart at the SFT stage, and improves Pass@32 by 69\\% on average over the OpenOneRec-SFT reasoning baseline. Code is available at https://github.com/aboluo2003/R-2-SFT.",
+      "published": "2026-11-26T12:51:42Z",
+      "updated": "2026-11-26T12:51:42Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2611.36031v1",
+      "absUrl": "https://arxiv.org/abs/2611.36031v1",
+      "industrySource": ""
     },
     {
       "id": "http://arxiv.org/abs/2611.32855v1",
@@ -1141,50 +1189,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.00323v1",
       "absUrl": "https://arxiv.org/abs/2611.00323v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2610.39470v1",
-      "title": "RoFiGR: Coarse Routing, Fine Refinement via Level-Adaptive Distillation in Multimodal Generative Recommendation",
-      "authors": [
-        "Ji Dai",
-        "Zhipeng Wei",
-        "Zhuang Zhuang",
-        "Rongfeng Guo",
-        "Jie Chen",
-        "Quan Fang",
-        "Fei Pan"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommenders predict an item's semantic identifier (SID) one code at a time. Early codes select broad branches, so a routing error can exclude relevant items before fine-grained prediction begins. In multimodal recommendation, these coarse decisions must reflect collaborative preferences as well as item semantics. We introduce RoFiGR, a two-tree recommender that uses collaborative information in both SID construction and generation. It aligns cumulative L1-L2 code vectors with frozen collaborative item embeddings and explicitly encodes item distance and source level in the serialized history. During generation, a sequential teacher supervises legal branches. Fixed coarse-level weights maintain routing supervision, while a bounded adaptive residual allocates additional weight according to teacher-student demand. On Instruments, Arts, and Games, RoFiGR improves all five ranking metrics over the evaluated external baselines. Five-seed paired tests with Holm correction support the main NDCG@10 improvements. Comparisons with alternative collaborative supervision objectives and tokenizers support the proposed design. Matched task and decoding analyses distinguish the effects of training exposure, stream fusion, and candidate budgets.",
-      "published": "2026-10-29T06:41:57Z",
-      "updated": "2026-10-29T06:41:57Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2610.39470v1",
-      "absUrl": "https://arxiv.org/abs/2610.39470v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2610.39273v1",
-      "title": "PFA: Attention Can Be Progressively Focused in Long-Sequence Generative Recommendation",
-      "authors": [
-        "Pengjie Zhou",
-        "Weiqin Yang",
-        "Haibo Xing",
-        "Hao Deng",
-        "Jinxin Hu"
-      ],
-      "affiliations": [],
-      "abstract": "Long user behavioral sequences improve the performance of generative recommendation (GR), but computing full attention over long histories during autoregressive beam search decoding incurs substantial online inference latency. To accelerate long-sequence decoding, existing approaches typically rely on static history compression or dynamic top-k sparse attention; however, the former risks losing critical semantics, whereas the latter incurs significant overhead from repeated token selection and non-contiguous memory access. In this work, we thoroughly analyze attention patterns during GR decoding and reveal two key properties: (i) progressive attention focusing, where attention progressively focuses on a small subset of critical historical tokens; and (ii) cross-step ranking consistency, where their importance rankings remain relatively stable across subsequent decoding steps. Motivated by these observations, we propose Progressively Focused Attention (PFA), an efficient sparse decoding framework for long-sequence GR. PFA retains full attention at the initial decoding step to explore global historical preferences. It then establishes a shared importance ranking through cross-beam weighted aggregation and reorders the key-value cache of the selected tokens into a contiguous memory layout. Subsequent decoding steps reuse this ranking and geometrically reduce the token budget, preserving critical semantics while lowering computational and memory access overhead. Extensive experiments on two public benchmarks and a large-scale industrial dataset demonstrate that PFA outperforms state-of-the-art baselines. A 7-day online A/B test on a large-scale e-commerce advertising platform further confirms that PFA delivers substantial business gains while maintaining low inference latency. Our code is publicly available at https://anonymous.4open.science/r/PFA-review-088D.",
-      "published": "2026-10-29T03:25:07Z",
-      "updated": "2026-10-29T03:25:07Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2610.39273v1",
-      "absUrl": "https://arxiv.org/abs/2610.39273v1",
       "industrySource": ""
     }
   ]
