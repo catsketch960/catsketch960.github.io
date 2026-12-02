@@ -1,7 +1,79 @@
 {
-  "lastUpdated": "2026-11-30T09:40:54Z",
-  "totalResults": 869,
+  "lastUpdated": "2026-12-02T22:34:34Z",
+  "totalResults": 881,
   "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.01572v1",
+      "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
+      "authors": [
+        "Jinfeng Xu",
+        "Zheyu Chen",
+        "Ziyue Peng",
+        "Shuo Yang",
+        "Jinze Li",
+        "Jian Chen",
+        "Wenhao Yuan",
+        "Shujie Li",
+        "Victor Leung"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommender models represent items as discrete semantic IDs and generate recommendation lists as token sequences. This design makes item identifiers more than bookkeeping devices: they become the model-facing interface between a dynamic catalog and an autoregressive recommender. In continual environments, refreshing semantic IDs can improve adaptation to newly observed interactions, but it can also migrate the token targets of old and frequent items. Such migration perturbs historical sequences, weakens previously learned token-embedding alignment, and can waste substantial computation without proportional ranking gains. This paper studies \\emph{stability-constrained semantic ID evolution}, a continual recommendation problem that jointly optimizes ranking utility and interface migration cost. We first show that unconstrained semantic-ID evolution can create high support-weighted and head-item code churn, revealing a mismatch between code adaptivity and serving stability. We then propose SCOPE, a deployment-layer method that treats updated codes as candidates and selects only the migrations expected to improve recommendation while satisfying explicit stability constraints. SCOPE supports lightweight drift-based utilities and teacher-rank-aligned utilities, and admits budgeted selection with interpretable migration controls. On continual Amazon recommendation benchmarks, SCOPE improves H@10 and N@10 over full migration across the evaluated dataset-period comparisons, while reducing support-weighted churn by up to 82.7\\%, test-sequence position perturbation by 57.2\\%, and consistently suppressing migrations among high-support head items. These results suggest that continual generative recommendation should evaluate not only how well semantic IDs adapt, but also how reliably their token interface evolves.",
+      "published": "2026-12-01T11:25:47Z",
+      "updated": "2026-12-01T11:25:47Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.01572v1",
+      "absUrl": "https://arxiv.org/abs/2612.01572v1",
+      "industrySource": "Amazon"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.41409v1",
+      "title": "LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation",
+      "authors": [
+        "Yixuan Xu",
+        "Yuheng Chen",
+        "Fan Zhang",
+        "Hailin Liu",
+        "Zhixi Xiong",
+        "Chao Yang",
+        "Yang Xiang",
+        "Chenji Pan",
+        "Can Yang"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommenders retrieve next items by predicting discrete semantic IDs (SIDs), yet existing decoders face an acute tension among index resolution, decoding efficiency, and multi-intent expressiveness. Autoregressive decoders serialize long codes across multiple backbone passes and risk pruning valid targets via beam search. Parallel decoders score flat codes in one pass, but predicting a single set of position-wise marginals breaks intra-item codeword coupling and can tie unsupported \"ghost\" tuples with plausible purchases. We introduce LAMP (Language-Aligned Multi-Intent Parallel Decoding), a single-pass generative recommender that preserves codeword coupling by scoring each candidate's complete ID under multiple learned intent slots before pooling via LogSumExp. During training, a soft winner-take-all mixture loss concentrates gradients on slots that better explain the observed target, while two training-only bidirectional language objectives -- next-title prediction and item-text-to-SID alignment through the shared code head -- anchor slot specialization in discrete code space at zero inference cost. Across three Amazon domains and three seeds, LAMP improves NDCG@10 by 25.0-29.9% over RPG; on the same Qwen3-0.6B backbone, it outperforms MiniOneRec-SFT-AR by 89.2-127.9% while cutting single-request p95 latency by 4.7x-11.9x and raising batched throughput by 13.4x-78.3x. Controlled ablations confirm that bidirectional grounding significantly widens the four-slot advantage over single-readout baselines across all three domains, while item-text alignment yields its largest lifts on low-frequency targets (+37.5-71.8%). LAMP further transfers to training-free SimHash IDs, improves on Toys from 0.6B to 4B parameters, and ranks a resampled one-million-item catalog in 24.0 ms at p95.",
+      "published": "2026-11-30T15:32:56Z",
+      "updated": "2026-11-30T15:32:56Z",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2611.41409v1",
+      "absUrl": "https://arxiv.org/abs/2611.41409v1",
+      "industrySource": "Amazon"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.41084v2",
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "authors": [
+        "Jingyu Li",
+        "Chenhao He",
+        "Qiuyi Xin",
+        "Pengcheng Zhang"
+      ],
+      "affiliations": [],
+      "abstract": "Large language models (LLMs) have spurred interest in generative recommenders that use item descriptions alongside interaction histories to predict what a user will choose next. Generative recommenders retrieve items by predicting semantic identifiers (SIDs) one symbol at a time. Users who reach the same SID prefix face the same catalog-valid continuations, yet their histories can favor different subtrees. An observed item's path supplies a ranking signal only at prefixes with competing continuations. We propose Jev-GR, which encodes a user's historical SIDs, their corresponding item descriptions, and the current prefix with a Qwen backbone and an OpenJev-initialized adapter. A depth-specific projection scores the valid next symbols from one shared prefix state. Supervised fine-tuning averages each target's loss over its branching positions, and beam search ranks unseen items by the cumulative log probabilities of their paths. On the Amazon Industrial and Scientific and Tools and Home Improvement (5-core) datasets, Jev-GR achieves Recall@20 of 0.0893 and 0.0453, respectively, compared with 0.0721 and 0.0349 for the strongest baseline on each dataset. Ablation study shows that Recall and NDCG fall on both datasets when the adapter is frozen or the loss is normalized by the full SID length.",
+      "published": "2026-11-30T12:48:11Z",
+      "updated": "2026-12-01T08:44:53Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2611.41084v2",
+      "absUrl": "https://arxiv.org/abs/2611.41084v2",
+      "industrySource": "Amazon"
+    },
     {
       "id": "http://arxiv.org/abs/2611.36946v1",
       "title": "MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services",
@@ -213,81 +285,215 @@
       "industrySource": "Amazon"
     },
     {
-      "id": "http://arxiv.org/abs/2611.02981v1",
-      "title": "Utility-Aware Generative Recommendation: Utility-Enriched Semantic Codes and Utility-Guided Decoding",
+      "id": "http://arxiv.org/abs/2612.01649v1",
+      "title": "Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation",
       "authors": [
-        "Yang Hu",
-        "Duo Wang",
-        "Ning Li",
-        "Kang Li",
-        "Junda She",
-        "Chengcheng Guo",
-        "Kuo Cai",
-        "Bin Liu",
-        "Youhua Liu",
-        "Xiaoshuang Chen"
+        "Ruifeng Ren",
+        "Shaojie Zhu",
+        "Yudong Li",
+        "Jingsen Zhang",
+        "Yong Liu",
+        "Chengxiang Zhuo",
+        "Zang Li"
       ],
       "affiliations": [],
-      "abstract": "Generative recommendation has been widely adopted in large-scale industrial recommendation systems, where multimodal item embeddings are quantized into offline semantic identifiers (SIDs) and items are retrieved by autoregressively generating their SIDs. However, conventional SID construction often underrepresents item utility reflected in post-exposure behaviors such as shares, long views, and video completion, making semantically similar items with different utility insufficiently distinguishable while struggling to accommodate rapidly changing utility signals. Moreover, generation likelihood may be misaligned with downstream utility, causing high-utility candidates to be prematurely pruned during beam search before post-generation reranking or training-time reward alignment can effectively compensate. To address these limitations, we propose UAGR, which aligns both SID construction and decoding with downstream multi-objective utility. Our Utility-Enriched Semantic Codes preserve the original semantic information while incorporating item-level utility without increasing SID length or vocabulary size, supporting incremental utility updates with no additional tokenization or sequence-decoding cost. Meanwhile, our Utility-Guided Decoding estimates candidate utility by combining predictions of multiple post-exposure outcomes and incorporates these estimates into beam scoring, reducing the risk of prematurely pruning high-utility paths while enabling flexible utility control without interfering with generative backbone training. Extensive offline experiments and online A/B tests under real-world traffic demonstrate the effectiveness and deployability of UAGR, which has been fully deployed on Kuaishou and increases video watch time by 0.206\\% online.",
-      "published": "2026-11-02T11:48:34Z",
-      "updated": "2026-11-02T11:48:34Z",
+      "abstract": "Generative recommendation increasingly represents items with hierarchical Semantic IDs (SIDs) and formulates next-item prediction as autoregressive token generation. While pretrained large language models (LLMs) have shown strong potential for SID-based recommendation, how they exploit the internal structure of SIDs remains insufficiently understood. In this work, we conduct a fine-grained analysis of hierarchical SIDs in LLM-based generative recommendation. We find that the advantage of pretrained LLMs is highly concentrated at early SID levels, which are both sufficient and necessary for recovering item semantics and are more critical for preserving behavior-relevant information. This observation motivates us to explicitly optimize early SID decisions through preference learning. However, we show that standard Direct Preference Optimization (DPO) is mismatched with autoregressive SID generation: suffix tokens introduce both margin-scale and gradient-direction interference, such that improvement of the critical decision cannot be guaranteed. To address this issue, we propose Critical-Branch Direct Preference Optimization (CB-DPO), which applies preference supervision directly at the first-divergence position of each preference pair, providing a cleaner optimization signal and guaranteeing an increase in the critical margin. Experiments on KuaiRec and KuaiRand-1K demonstrate the effectiveness of CB-DPO across both LLM-based and LLM-free generative recommendation models.",
+      "published": "2026-12-01T12:07:52Z",
+      "updated": "2026-12-01T12:07:52Z",
       "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.01649v1",
+      "absUrl": "https://arxiv.org/abs/2612.01649v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.01219v1",
+      "title": "Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation",
+      "authors": [
+        "Cong Xu",
+        "Zihan Liao",
+        "Lingxiao Wei",
+        "Jun Wang",
+        "Wei Zhang"
+      ],
+      "affiliations": [],
+      "abstract": "Residual Quantization (RQ) has been widely adopted for constructing item semantic IDs in generative recommendation. While previous efforts have focused on incorporating collaborative information through elaborate training objectives, the residual quantization strategy itself has rarely been examined. In particular, RQ still suffers from two fundamental limitations. (I) Hierarchy: residual quantization greedily encodes as much information as possible at each stage, yet provides no principled guarantee of the desired coarse-to-fine hierarchy. (II) Stability: RQ-based quantizers are known to be sensitive to codebook initialization and checkpoint cherry-picking, resulting in unstable performance and poor reproducibility. In this paper, we propose Structure Diffusion Quantization (SDQ), which interprets residual quantization stages as discretized graph diffusion at different time steps. SDQ offers three key advantages. First, based on Dirichlet energy, SDQ formally characterizes the common information encoded at each quantization stage, enabling an energy-guided hierarchical organization of semantic IDs. Second, it directly incorporates structural priors into quantization, facilitating collaborative information injection without elaborate loss designs. Third, it improves data utilization by providing broader supervision to code vectors on average, leading to more stable optimization and faster convergence. By enforcing forward--backward consistency in graph diffusion, SDQ-KMeans and SDQ-VAE substantially outperform their RQ-based counterparts in hierarchical structure, training stability, and downstream recommendation performance.",
+      "published": "2026-12-01T07:58:12Z",
+      "updated": "2026-12-01T07:58:12Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.01219v1",
+      "absUrl": "https://arxiv.org/abs/2612.01219v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.00568v1",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "authors": [
+        "Tianyi Chen",
+        "Sihan Chen",
+        "Xiaoyi Qu",
+        "Dan Zhao",
+        "Ruomei Yan",
+        "Can Goksen",
+        "Zhou Fang",
+        "Jean-Pascal Billaud",
+        "Maziar Sanjabi",
+        "Jason Li",
+        "Philippe Lacaille",
+        "Zejun Huang",
+        "Kunyu Cai",
+        "Christina Huang",
+        "Anil Ramakrishna",
+        "Daqi Sun",
+        "Mingfu Liang",
+        "Chongyang Bai",
+        "Henry Ma",
+        "Zaiwei Zhang",
+        "Yanhui Guo",
+        "Dian Yu",
+        "Feng Qi",
+        "Ankit Peshin",
+        "Yufei Li",
+        "Zhou Wang",
+        "Zhe Xu",
+        "Kevin Huang",
+        "Brooke Bian",
+        "Luming Liang",
+        "Yuzhen Huang",
+        "Shike Mei",
+        "Yavuz Yetim",
+        "Liyuan Li",
+        "Chao Li",
+        "Gaoxiang Liu",
+        "Sandeep Pandey",
+        "Xi Liu",
+        "Frank Shyu",
+        "Luke Simon"
+      ],
+      "affiliations": [],
+      "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
+      "published": "2026-11-30T23:48:51Z",
+      "updated": "2026-11-30T23:48:51Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.00568v1",
+      "absUrl": "https://arxiv.org/abs/2612.00568v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.40864v1",
+      "title": "Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck",
+      "authors": [
+        "Danil Gusak",
+        "Evgeny Frolov"
+      ],
+      "affiliations": [],
+      "abstract": "Codebook-based semantic IDs (SIDs), short discrete code sequences produced by quantization over item representations, made generative recommendation practical by turning catalog-scale retrieval into low-cardinality generation. Yet the same interface now concentrates the field's hardest questions. We revisit the canonical two-stage pipeline for SID-based recommendation - item tokenization using RQ-VAE, K-means variants, or related methods, followed by training a generator to emit the resulting codes - as a past-present-future story. Our thesis is that these identifiers succeeded as an enabling interface, but not yet as a stable theory of item identity for recommendation: a single SID must simultaneously preserve behaviorally useful similarity, protect identity under head-tail skew, survive catalog drift, align with language-model generators, and remain decodable under production constraints. We organize the present literature around five recurring fractures - objective mismatch, identity-versus-sharing tension, static codes in dynamic settings, LLM alignment tax, and serving feedback into identifier design - and argue that SID utility is regime-dependent: model capacity, catalog scale, and interaction density jointly determine whether semantic structure helps or is redundant. We close with a research agenda centered on recommendation-native tokenization, adaptive identity, explicit alignment protocols, and co-design of tokenization with serving.",
+      "published": "2026-11-30T10:21:29Z",
+      "updated": "2026-11-30T10:21:29Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2611.40864v1",
+      "absUrl": "https://arxiv.org/abs/2611.40864v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.40810v1",
+      "title": "Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation",
+      "authors": [
+        "Junxiang Zeng",
+        "Haopeng Jin",
+        "Bingkang Shi",
+        "Tao Yu",
+        "Yifei Ma",
+        "Tianyu Zong",
+        "Zhenyu Guan",
+        "Hao Liu",
+        "Hongzhu Yi"
+      ],
+      "affiliations": [],
+      "abstract": "Continuous multimodal embeddings and discrete semantic identifiers (SIDs) address complementary objectives: the former aligns heterogeneous observations in a metric space, whereas the latter allocates a finite catalog code budget for generative indexing and decoding. Standard residual vector quantization minimizes global reconstruction distortion, which can invert near-boundary query-candidate comparisons and force spurious fine-grained agreement when discriminative modalities are absent. We introduce Omni-SID, a retrieval-preserving semantic tokenizer learned over a frozen omni-modal embedding provider. Omni-SID jointly optimizes reconstruction commitment, query-margin preservation over near-boundary candidate triples, and partial-view coarse-prefix agreement gated by detached shared-evidence confidence. By coupling near-boundary comparisons with paired observation subsets during training, the tokenizer separates evidence-supported cross-view invariance from semantic shifts caused by missing audio, video, image, or text streams. We derive a deterministic pairwise margin certificate characterizing when continuous top-K rankings survive quantization, and export a versioned catalog manifest that serves dense retrieval, autoregressive decoding, parallel masked generation, discriminative ranking, and slate scoring from a single discrete code assignment. Across cross-modal audio-video retrieval and multimodal recommendation benchmarks, our evaluation framework isolates tokenizer retention and multi-consumer transfer from upstream representation gains under matched code budgets.",
+      "published": "2026-11-30T09:51:49Z",
+      "updated": "2026-11-30T09:51:49Z",
+      "categories": [
+        "cs.CV"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2611.40810v1",
+      "absUrl": "https://arxiv.org/abs/2611.40810v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.40349v1",
+      "title": "Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?",
+      "authors": [
+        "Yuqing Liu",
+        "Huiyuan Chen",
+        "Jingru Cheng",
+        "Geo Zhang",
+        "Philip S. Yu"
+      ],
+      "affiliations": [],
+      "abstract": "Semantic IDs have emerged as an effective representation for generative recommendation, where each item is represented by multiple discrete codes. These codes are typically serialized along the user interaction sequence into a flattened token sequence for generative modeling. However, such a formulation couples two structurally different sources of positional variation: the sequential order of user interactions and the hierarchical order induced by residual quantization. We argue that these two structures should be modeled on their respective positional axes. Based on this insight, we propose SimPos, a simple structure-aware positional modeling method that replaces the Transformer backbone's positional encoding with separate interaction-level and residual-level attention biases, requiring no additional learnable parameters. Experiments on four real-world recommendation datasets with different backbones and residual tokenizers show that SimPos consistently outperforms existing positional encoding methods, with relative gains of up to +24.88% in Recall@5. These results indicate that positional encoding matters in semantic ID-based generative recommendation, and that directly inheriting it from the Transformer backbone is suboptimal. Our code and data are available at https://github.com/KevinC2015/SimPos.",
+      "published": "2026-11-30T03:36:57Z",
+      "updated": "2026-11-30T03:36:57Z",
+      "categories": [
+        "cs.IR",
         "cs.LG"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.02981v1",
-      "absUrl": "https://arxiv.org/abs/2611.02981v1",
-      "industrySource": "Kuaishou"
+      "pdfUrl": "https://arxiv.org/pdf/2611.40349v1",
+      "absUrl": "https://arxiv.org/abs/2611.40349v1",
+      "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2611.02618v1",
-      "title": "USDB: Scaling Storage for Next-Generation Recommender Systems at ByteDance",
+      "id": "http://arxiv.org/abs/2611.40230v1",
+      "title": "Closed-loop weld lobe development in resistance spot welding using large language models",
       "authors": [
-        "Xiaoran Zhu",
-        "Jieming Cai",
-        "Weiping Yu",
-        "Xi Chen",
-        "Shu Cai",
-        "Jiahao Li",
-        "Yifan Xiao",
-        "Yan Deng",
-        "Yisha Zhou",
-        "Yu Lin",
-        "Shiru Ren",
-        "Siqiang Luo",
-        "Peng Xu",
-        "Junjun Chai"
+        "Zhaochen Yang",
+        "Wayne Cai",
+        "Venkat Aitharaju",
+        "Hassan Ghassemi-Armaki",
+        "Jeffrey A. Abell",
+        "Chenhui Shao"
       ],
       "affiliations": [],
-      "abstract": "Recommendation models consume increasingly long, attribute-rich user histories, making small continuous updates and repeated large reads a central storage asymmetry. We present USDB, ByteDance's unified sequence storage practice for streaming and batch workloads. CascadeLSM time-based compaction stages materialize application-specific histories; differentiated replicas share persistent files; partial dumps reconstruct inference inputs from captured recent state and versioned history; and a hybrid columnar format accelerates projected reads. These designs reuse maintenance results across ingestion, inference, and training. Production migration records show 85.8% lower mean write latency, while normalized deployment accounting shows 42.1% lower infrastructure cost. Controlled comparisons with an Optimized RocksDB sequence baseline show faster long-history reads across projections and client loads. Aggregation pushdown sustains 8.5x the throughput of ordinary reads under a constrained receive budget. Production reconstruction and direct-file training results demonstrate how shared sequence maintenance supports fresh serving and repeated historical access.",
-      "published": "2026-11-02T06:45:03Z",
-      "updated": "2026-11-02T06:45:03Z",
+      "abstract": "Weld lobe development is an important task in industrial resistance spot welding (RSW) because the lobe defines the combinations of welding current and welding time that produce acceptable welds. Welding engineers find the lobe boundaries through repeated trial welds and must repeat the trials whenever materials, equipment, or operating conditions change, which costs time, material, and labor. Large language models (LLMs) have been applied to manufacturing tasks such as knowledge retrieval, question answering, and process data analysis, but it is not known whether they can make quantitative process decisions. This paper proposes a closed-loop weld lobe development method for RSW using LLMs. In each iteration, the LLM selects the welding schedule for the next trial weld and updates its lobe prediction from the trial results collected so far. No task-specific training is required. We evaluate the method with Gemma, Claude Sonnet 5.5, and GPT-5.6 on eleven weld lobes from four open-access studies, using a virtual trial-welding laboratory built from the source data to return trial outcomes. After 30 trial welds, the mean interval intersection over union (IoU) between the predicted and reference lobes is 0.695, 0.902, and 0.821 for Gemma, Claude, and GPT, respectively. Two machine-learning baselines, Bayesian information-gain selection with Bayesian estimation and proximal policy optimization with Deep Sets, reach 0.871 and 0.769. Without trial feedback, the same LLMs recommend schedules poorly, with at most 33.3% of the recommended schedules falling inside the lobe. General-purpose LLMs can therefore develop weld lobes from trial feedback about as accurately as specialized machine-learning methods. The same approach could be used for other process development tasks in manufacturing where a process window is found through sequential experiments.",
+      "published": "2026-11-30T01:07:42Z",
+      "updated": "2026-11-30T01:07:42Z",
       "categories": [
-        "cs.DB"
+        "cs.AI"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.02618v1",
-      "absUrl": "https://arxiv.org/abs/2611.02618v1",
-      "industrySource": "ByteDance"
+      "pdfUrl": "https://arxiv.org/pdf/2611.40230v1",
+      "absUrl": "https://arxiv.org/abs/2611.40230v1",
+      "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2610.41854v1",
-      "title": "LLM Recommenders Produce Demographic Inequality Through Content Preferences",
+      "id": "http://arxiv.org/abs/2611.39730v1",
+      "title": "CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
       "authors": [
-        "Nicolò Pagan",
-        "Petter Törnberg",
-        "Christopher A. Bail",
-        "Christopher Barrie"
+        "Jiayin Feng",
+        "Min Gao",
+        "Zongwei Wang",
+        "Bincheng Gu",
+        "Junliang Yu"
       ],
       "affiliations": [],
-      "abstract": "Large language models (LLMs) are increasingly being integrated into systems that rank and recommend online content. We examine how this shift can produce demographic inequality in whose voices are surfaced. Using 10,000 Twitter/X posts written by 1,000 survey respondents and linked to verified self-reported characteristics across nine demographic attributes, we conduct a controlled recommendation experiment across three LLM providers, six recommendation objectives, and five levels of contextual information. By varying whether models receive post text alone, platform metadata, or explicit author demographics, we isolate three pathways to unequal recommendation: preferences for demographically patterned content, reliance on unequal engagement signals, and direct use of disclosed identity. We find that demographic inequality emerges from text alone. Models consistently favour longer, more negative, and more opinionated posts, particularly those concerning news and social issues, producing systematic differences in the demographic composition of recommended authors. Platform metadata generally amplifies these inequalities, while explicitly disclosing authors' demographic characteristics produces little additional change. Recommendation objectives mainly affect the magnitude of these patterns: controversial framing intensifies both content and demographic skew, whereas popularity-oriented framing dampens it, although for some attributes - most notably age - the objective can also reverse which group is favoured. LLM-based recommenders can therefore reproduce demographic inequality by proxy, not through explicit demographic targeting, but through preferences for content and engagement signals already structured by social inequality.",
-      "published": "2026-10-30T15:11:08Z",
-      "updated": "2026-10-30T15:11:08Z",
+      "abstract": "LLM-based recommendation agents have demonstrated considerable potential in understanding user preferences and supporting personalized decision-making. However, existing approaches primarily rely on instance-specific interaction contexts or case-level external memory for preference modeling. While useful, such information is often redundant and context-bound, providing limited reusable guidance for preference interpretation and candidate comparison. To address this limitation, we propose CRAFTS (Candidate-Ranking Agent with Feedback-Refined Transferable Skills), a framework that abstracts recurring patterns of preference judgment and candidate comparison from historical recommendation experiences into transferable decision skills. Given a new recommendation instance, CRAFTS retrieves the skills most relevant to its interaction context. To bridge the gap between skill retrieval and effective skill use, CRAFTS introduces skill-guided trajectory supervision. Specifically, a high-capacity teacher model generates recommendation trajectories that demonstrate when and how to apply the retrieved skills. These trajectories supervise a lightweight recommendation agent to selectively integrate relevant skills into candidate-level ranking decisions. CRAFTS further performs feedback-driven Skill Bank evolution by analyzing failed recommendation trajectories to identify missing or insufficient decision patterns and update the Skill Bank accordingly. Experiments on multiple recommendation benchmarks demonstrate the effectiveness of CRAFTS while ablation studies further validate the effectiveness of transferable skill learning and adaptive skill utilization. The source code is available at https://github.com/ooYooYoo/CRAFTS_code.",
+      "published": "2026-11-29T14:54:17Z",
+      "updated": "2026-11-29T14:54:17Z",
       "categories": [
-        "cs.CY",
-        "cs.SI"
+        "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2610.41854v1",
-      "absUrl": "https://arxiv.org/abs/2610.41854v1",
-      "industrySource": "Meta"
+      "pdfUrl": "https://arxiv.org/pdf/2611.39730v1",
+      "absUrl": "https://arxiv.org/abs/2611.39730v1",
+      "industrySource": ""
     },
     {
       "id": "http://arxiv.org/abs/2611.37093v1",
@@ -996,199 +1202,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.03272v1",
       "absUrl": "https://arxiv.org/abs/2611.03272v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.02556v1",
-      "title": "OctEx: Billion-Scale Vector Search by Precomputed Lattice Neighbor Lists on GPUs",
-      "authors": [
-        "Dongfang Zhao"
-      ],
-      "affiliations": [],
-      "abstract": "Approximate nearest-neighbor search on GPUs serves retrieval-augmented generation, recommendation, and deduplication over datasets of up to billions of vectors. The fastest GPU indexes at high recall, such as CAGRA, walk proximity graphs in chained rounds, each of which waits for the distances of the previous one. High recall therefore costs many dependent rounds per query. Our insight is to spend the HBM of the GPUs on precomputed neighbor lists, so that a query reads its candidates in one parallel step instead of a chain of rounds. This paper turns the above insight into a GPU vector search system, namely OctEx, which holds hundreds of randomly projected copies of the dataset in GPU memory. Every copy rounds its vectors to the nearest points of a regular grid whose cells are nearly round and stores for every populated cell the list of vectors nearest to its center. A query reads the lists of its cells in all copies at once and then, in a fixed number of waves, the precomputed neighbor lists of its best hits. OctEx ranks the union of all hits by an int8 sketch before one exact rerank. OctEx runs the whole search of a batch as CUDA graphs over all GPUs of a server and places every part of its index in HBM or host memory by its access frequency. On four H100 GPUs at recall 0.95 to 0.995, OctEx outperforms CAGRA by 2.0x to 46.4x on seven datasets of up to one hundred million vectors, and by 1.46x to 2.05x on the one billion vectors of Deep1B and SIFT1B, whose indexes it builds in 44 to 47 minutes. OctEx also outperforms GGNN, PathWeaver, FlowANN, and the cuVS inverted file indexes IVF-PQ and IVF-RaBitQ by 5.4x to 343x.",
-      "published": "2026-11-02T05:30:22Z",
-      "updated": "2026-11-02T05:30:22Z",
-      "categories": [
-        "cs.DC"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.02556v1",
-      "absUrl": "https://arxiv.org/abs/2611.02556v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.02463v1",
-      "title": "Think Globally, Generate Personally: Multi-View Thinking with Adaptive Generation for Generative Recommendation",
-      "authors": [
-        "Yuxuan Hu",
-        "Yingyi Zhang",
-        "Wenlin Zhang",
-        "Chao Zhang",
-        "Haotian Nan",
-        "Ziwei Liu",
-        "Jiancheng Dong",
-        "Tongzhou Wu",
-        "Beibei Kong",
-        "Lei Cheng",
-        "Chengxiang Zhuo",
-        "Zang Li",
-        "Wanyu Wang",
-        "Xiangyu Zhao"
-      ],
-      "affiliations": [],
-      "abstract": "Semantic-ID-based (SID) generative recommendation (GR) represents each item as a sequence of discrete tokens and predicts the next item through autoregressive SID generation. However, existing methods face two challenges. First, insufficient shared context modeling for user sequences: full-history and recent behaviors provide overlapping yet complementary evidence, but modeling them within a single sequence may dilute current cues, whereas processing them through separate streams may fail to coordinate them. Second, insufficient personalized adaptation in progressive SID decisions: although decoder states evolve with generated prefixes, existing models typically use a shared output-side transformation across recommendation instances, without explicitly selecting a transformation suited to the current user need. To address these challenges, we propose Multi-View Thinking with Adaptive Generation (MV-Thinker), a framework that Thinks Globally and Generates Personally. First, Multi-View Temporal Thinking uses view-specific thinking queries and readers over overlapping full-history and recent-history views, coordinating both sources into complementary user-conditioned contexts before SID generation. Second, Hierarchical Residual Adaptation organizes lightweight adapters into nested residual paths before a shared vocabulary projection, adaptively transforming context-bearing decoder states for SID decisions. Extensive experiments on four public datasets demonstrate that MV-Thinker consistently outperforms strong discriminative and generative recommendation baselines across multiple ranking metrics. The implementation code and datasets are available on: https://anonymous.4open.science/r/MV-Thinker",
-      "published": "2026-11-02T03:26:15Z",
-      "updated": "2026-11-02T03:26:15Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.02463v1",
-      "absUrl": "https://arxiv.org/abs/2611.02463v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.02457v1",
-      "title": "Multi-Teacher Reasoning Distillation for LLM Recommendation with Self-Exploration",
-      "authors": [
-        "Liangbo Ning",
-        "Siyuan Liang",
-        "Yi Zhou",
-        "Yifeng Zhang",
-        "Qing Li",
-        "Wenqi Fan",
-        "Dacheng Tao"
-      ],
-      "affiliations": [],
-      "abstract": "Reasoning-augmented recommender systems (RecSys) enhance user preference modeling by generating reasoning trajectories over historical interactions before making recommendations. Knowledge distillation provides a practical paradigm for transferring such reasoning capabilities from powerful large language models to lightweight RecSys. However, existing methods typically rely on a single fixed teacher, remain constrained by the teacher knowledge ceiling, and indiscriminately distill teacher-generated trajectories without assessing their actual utility for downstream recommendation. To address these limitations, we propose MUSE (Multi-Teacher Utility-guided Selection with Self-Exploration), an adaptive reasoning distillation framework that jointly improves reasoning generation and reasoning utilization. MUSE first constructs a diverse reasoning pool using multiple teacher LLMs and progressively augments it via student self-exploration, enabling the student to leverage the strengths of different teachers and gradually explore reasoning strategies beyond teacher imitation. We then develop Rank-Gain Utility Assessment (RGUA), which evaluates each candidate according to the normalized full-catalog rank improvement of the ground-truth item and identifies the most and least recommendation-beneficial trajectories. Based on these utility-aware trajectory pairs, we introduce dual-level contrastive learning objectives that guide the student generator to prefer beneficial reasoning while training the recommendation encoder to more effectively exploit recommendation-relevant preference evidence. Extensive experiments on three real-world datasets demonstrate the effectiveness and robustness of the proposed framework.",
-      "published": "2026-11-02T03:20:28Z",
-      "updated": "2026-11-02T03:20:28Z",
-      "categories": [
-        "cs.IR",
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.02457v1",
-      "absUrl": "https://arxiv.org/abs/2611.02457v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.01568v1",
-      "title": "Search-Aware On-Policy Self-Distillation with Sibling Alignment for Generative Recommendation",
-      "authors": [
-        "Rongfeng Guo",
-        "Zhuang Zhuang",
-        "Ji Dai",
-        "Peng Zhao",
-        "Shijie Li",
-        "Jie Chen",
-        "Teng Long",
-        "Vincent Tao Hu",
-        "Fei Pan"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation retrieves items by autoregressively generating semantic IDs, typically via beam search. On-policy self-distillation (OPSD) enhances training supervision by transferring privileged self-teacher knowledge at student-generated states. However, beam-search retention depends on competition among prefixes: visited states differ in importance, and initially reliable decisions may approach the pruning boundary as training evolves. Moreover, conventional distribution matching couples target-token confidence with preferences among competing continuations, potentially weakening relational supervision when the self-teacher strongly favors the target. To address these challenges, we propose Search-Aware On-Policy Self-Distillation (SA-OPSD), a framework that transfers privileged self-teacher knowledge to the states visited during the student's own beam search. Specifically, we introduce Evolving-Boundary Sampling, which prioritizes search-critical states by considering both current pruning-boundary proximity and initial-reference retention-margin decline under a controlled distillation budget. Furthermore, we develop Confidence-Decoupled Branch Distillation, which separates target-probability calibration from informative sibling relations to better preserve the teacher's preferences among competing branches. Experiments on Industrial, Office, and Instruments demonstrate strong performance for SA-OPSD.",
-      "published": "2026-11-01T04:50:25Z",
-      "updated": "2026-11-01T04:50:25Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.01568v1",
-      "absUrl": "https://arxiv.org/abs/2611.01568v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.01129v1",
-      "title": "HiGenTrans: Hierarchical LLM Knowledge Transfer for Generative Recommendation",
-      "authors": [
-        "Zhuohang Jiang",
-        "Yuxin Chen",
-        "Haohao Qu",
-        "ZeFei luo",
-        "Yunlong Wang",
-        "Xu Yuan",
-        "Haojie Ding",
-        "Boheng Zhang",
-        "Fan Yang",
-        "Hongyang Wang",
-        "Jun Wang",
-        "Zhongbo Sun",
-        "Wenqi Fan",
-        "Li Qing",
-        "Wenwu Ou",
-        "Peng Jiang"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation promises to simplify conventional multi-stage recommender systems by generating item Semantic IDs (SIDs) autoregressively. However, two obstacles limit its effective- ness in industrial settings: interaction-only supervision underuses the semantic knowledge encoded in pretrained language models, while beam-search likelihood ranks token sequences rather than directly estimating item relevance. To address these limitations, we propose HiGenTrans, a three-level framework that introduces LLM knowledge at the input, representation, and decision levels. First, Global Semantic Priming (GSP) adds an LLM-derived user representation to the beginning-of-sequence embedding, provid- ing a semantic prior before SID generation. Second, Hierarchi- cal Representation Transfer (HRT) aligns intermediate LLM representations with depth-matched GenRec layers through mean- centered projections and gated residual connections. Finally, Multi- Signal Decision Calibration (MDC) uses a lightweight mixture- of-experts calibrator to combine semantic relevance, generation confidence, and candidate-set context when reranking beam-search outputs. All semantic features are computed only from the observ- able interaction prefix, preventing target leakage, and can be cached offline. Experiments on three public benchmarks show that HiGen- Trans improves Recall@10 by up to 12.9% and NDCG@10 by up to 33.7% over the strongest baselines. These results demonstrate the value of transferring LLM knowledge at complementary stages of the generative recommendation pipeline.",
-      "published": "2026-10-31T17:19:23Z",
-      "updated": "2026-10-31T17:19:23Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.01129v1",
-      "absUrl": "https://arxiv.org/abs/2611.01129v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.01072v1",
-      "title": "Where Beam Search Loses Top-Ranked Items:First-Step Coverage in Generative Recommendation",
-      "authors": [
-        "Heng Yao",
-        "Hanwei Zhu"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation can reproduce a wider beam's ranked output with roughly half the prefix-capacity budget by reallocating retention capacity across semantic-ID positions. We identify a \\emph{first-step coverage bottleneck}: across six full-test settings of the TIGER generative recommender spanning three domains and two identifier constructions, every pruned exact top-10 path is first lost at the initial decoding step. An exact-catalog reference isolates search losses and guides a controlled budget intervention. Moving width to the first step raises Search Recall@10 by 0.96--10.90 percentage points at Beam-50's unchanged budget. Across all 77,373 test users with residual-quantized variational autoencoder (RQ-VAE) tokenization, the reallocated schedule reproduces Beam-100's ordered top-10 at nominal budgets of 151 rather than 301, without retraining or changing identifiers or scores. Matched-output timing saves 6.35--6.39\\% of decoder latency; profiling identifies the execution costs that limit the translation from reduced search work to runtime savings. Larger-candidate experiments reveal how output size changes retention requirements. These findings make budget placement an actionable serving decision: locate ranking loss, redirect search capacity, and preserve downstream inputs before increasing uniform beam width.",
-      "published": "2026-10-31T16:09:48Z",
-      "updated": "2026-10-31T16:09:48Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.01072v1",
-      "absUrl": "https://arxiv.org/abs/2611.01072v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.00564v1",
-      "title": "WAR-CRAFT: Refining Web API Recommendations through Requirement Auditing",
-      "authors": [
-        "Zishuo Xu",
-        "Dezhong Yao",
-        "Zhiqiang Xu"
-      ],
-      "affiliations": [],
-      "abstract": "Web API recommenders return a set of APIs for a mashup request but do not check it against provider documentation, the main public evidence of an API's capabilities. The set can therefore contain unsupported or redundant APIs and miss requested capabilities. Filling every apparent gap does not fix this, because a gap may already be served, may not need its own API, or may have no documented provider. We study post-recommendation refinement, which revises a frozen recommender's output using only the request, the catalog, and provider documentation. We propose WAR-CRAFT, which treats refinement as three decisions. An LLM removes unsupported or subsumed APIs by judging candidates jointly, then audits the remaining set against a requirement checklist derived from the request. For each uncovered requirement, a fine-tuned catalog-constrained Resolver proposes a catalog API or abstains, and an independent documentation check admits only supported proposals. On ProgrammableWeb with 7 heterogeneous upstream recommenders, WAR-CRAFT raises mean SetF1 from 0.558 to 0.644, above the strongest of 5 refinement baselines (62.5%), and roughly halves functional redundancy (0.127 to 0.065) without changing mean functional coverage. Gains range from +2.2 points on generative recommenders to +18.2 on fixed-cutoff rankers. At matched set sizes, WAR-CRAFT still outperforms truncating the upstream output, so the gain is not explained by set-size calibration alone. Our code is available at https://github.com/ZsXu-enrico/WAR-CRAFT.",
-      "published": "2026-10-31T02:42:26Z",
-      "updated": "2026-10-31T02:42:26Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.00564v1",
-      "absUrl": "https://arxiv.org/abs/2611.00564v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.00323v1",
-      "title": "Beyond Semantic IDs: Atomic Creator Tokens for Large-Scale Generative Recommendation",
-      "authors": [
-        "Zhuosheng Liu",
-        "Yihan Wu",
-        "Ziyun Xu",
-        "Xiaoxuan Liu",
-        "Longfei Yun",
-        "Kevin Han",
-        "Mingze Gao",
-        "Pengfei Wang",
-        "Junfeng Pan",
-        "Wenjie Fu",
-        "Haoran Liu"
-      ],
-      "affiliations": [],
-      "abstract": "Recommending creators that a user does not yet follow is a cold-start problem: from hundreds of thousands of popular creators and only a short trail of prior engagements, the system must predict the next creator worth surfacing. The prevailing generative recommendation recipe tokenizes each creator into a \\emph{Semantic ID} (SID) by quantizing a frozen embedding and trains a language model to generate SIDs. We show that this SID layer, not the language model, is the binding constraint. The creator-to-SID map is many-to-one, so colliding creators must be resolved by a popularity tie-break that caps creator-level recall and favors already-popular creators, and the frozen quantizer stops the training gradient from reaching the creator representation. We propose Atomic Creator Token (ACT), which gives every creator its own vocabulary token trained end-to-end. The map is bijective, so collisions are impossible and inference is a direct top-$k$ over creator logits. In a controlled comparison on production data in which the token layer is the only variable, ACT improves creator-level Recall@15 by 19.8 points ($1.84\\times$) over a matched SID baseline, still leads when the SID codebook is enlarged $64\\times$, and serves at ${\\sim}2.7\\times$ lower per-user latency. The advantage carries over to the public KuaiRand dataset, where ACT is the only method that beats a global-popularity baseline, provided each creator token sees enough training examples. In a live A/B test, ACT is directionally positive on every reported metric against both the SID-enhanced and the classic production rankers.",
-      "published": "2026-10-30T19:43:04Z",
-      "updated": "2026-10-30T19:43:04Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.00323v1",
-      "absUrl": "https://arxiv.org/abs/2611.00323v1",
       "industrySource": ""
     }
   ]
