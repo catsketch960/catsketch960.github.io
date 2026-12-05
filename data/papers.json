@@ -1,7 +1,29 @@
 {
-  "lastUpdated": "2026-12-02T22:34:34Z",
-  "totalResults": 881,
+  "lastUpdated": "2026-12-05T08:54:48Z",
+  "totalResults": 884,
   "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.04884v1",
+      "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
+      "authors": [
+        "Ji Dai",
+        "Zhuang Zhuang",
+        "Rongfeng Guo",
+        "Jie Chen",
+        "Quan Fang",
+        "Fei Pan"
+      ],
+      "affiliations": [],
+      "abstract": "Several multimodal generative recommenders are trained with cross-conditioned objectives for textual and visual semantic identifier (SID) prediction, yet standard inference generates modality-specific candidates and fuses completed lists without critiquing individual decisions. On SynGR, nearly half of native Top-10 misses lie outside the union of four width-20 direct and reciprocal beams, beyond fixed-set reranking. We introduce RECAP (Reciprocal Evidence Critique with Actionable Prefix Repair), a 6.1M-parameter supervised correction plug-in for frozen backbones with compatible reciprocal interfaces. It localizes the first likely divergence, abstains without a credible legal alternative, and otherwise revokes and repairs the dependent suffix under refreshed evidence. Repaired proposals are rescored by the native model and compete for inclusion in the original fixed-width beam before unchanged fusion. Across MQL4GRec, MACRec, and SynGR on three Amazon categories, reciprocal critique improves localization over self critique in all nine settings. RECAP yields 4.4%-5.7% relative NDCG@10 gains while retaining over 98.9% of native Top-10 hits. On SynGR, measured-cost comparisons favor it over wider native search within its latency budget, process-guided search, and a more expensive train-matched reranker.",
+      "published": "2026-12-03T03:06:18Z",
+      "updated": "2026-12-03T03:06:18Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.04884v1",
+      "absUrl": "https://arxiv.org/abs/2612.04884v1",
+      "industrySource": "Amazon"
+    },
     {
       "id": "http://arxiv.org/abs/2612.01572v1",
       "title": "Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation",
@@ -264,25 +286,93 @@
       "industrySource": "Amazon"
     },
     {
-      "id": "http://arxiv.org/abs/2611.07425v2",
-      "title": "BRIDGE: Bridging the Semantic Quantization Gap for Generative Recommendation",
+      "id": "http://arxiv.org/abs/2612.05351v1",
+      "title": "PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost",
       "authors": [
-        "Yatong Xiao",
-        "Mingjie Sun",
-        "Peng Wang",
-        "Wenjin Wu",
-        "Peng Jiang"
+        "Tianyi Chen",
+        "Christina Huang",
+        "Jiachen Sun",
+        "Anil Ramakrishna",
+        "Daqi Sun",
+        "Kevin Huang",
+        "Zhou Fang",
+        "Baekjin Kim",
+        "Mingfu Liang",
+        "Feng Qi",
+        "Zaiwei Zhang",
+        "Yanhui Guo",
+        "Dian Yu",
+        "Yufei Li",
+        "Yavuz Yetim",
+        "Gaoxiang Liu",
+        "Jean-Pascal Billaud",
+        "Sandeep Pandey",
+        "Frank Shyu",
+        "Xi Liu",
+        "Luke Simon"
       ],
       "affiliations": [],
-      "abstract": "Generative recommendation retrieves items by autoregressively generating Semantic IDs(SIDs), where an RQ-VAE quantizes each item into a hierarchical SID sequence that the decoder generates level by level. We identify an overlooked bottleneck in this paradigm: the Semantic Quantization Gap(SQG). Quantization derives SIDs from rich continuous signals, including codebook centroids, local neighborhood geometry, and level-wise entropy. However, the decoder receives only discrete identifiers and loses the semantic structure that shaped them. This mismatch manifests in three ways: a grounding gap, where the decoder lacks semantic anchors when target-side information is limited; a neighborhood gap, where token-level supervision discards inter-item similarity and exacerbates exposure bias; and a difficulty gap, where computation is allocated uniformly despite generation difficulty diminishing with depth. To bridge the SQG, we propose BRIDGE. Codebook-grounded latent reasoning injects frozen quantizer centroids as semantic anchors before SID generation. Privileged EMA self-distillation transfers neighborhood-aware knowledge from a teacher to an on-policy student, preserving inter-item geometry while mitigating exposure bias. Effort-aware recurrence allocates more computation to the challenging early levels and progressively reduces it with depth. Across three Amazon benchmarks, BRIDGE improves Recall@10 and NDCG@10 by 10.9% and 9.7% on average over the strongest baseline (up to 12.6% and 10.7%). In a one-week online A/B experiment on a large-scale e-commerce advertising platform with 5% traffic, BRIDGE improves eCPM by 0.65%.",
-      "published": "2026-11-05T04:20:01Z",
-      "updated": "2026-11-09T12:03:15Z",
+      "abstract": "Elastic Matryoshka inference allows a single deep neural network to activate subnetworks of different widths in a nested manner to accommodate varying serving budgets. However, constructing such nested networks typically requires costly specialized training. We introduce Post-Training Matryoshka Optimization (PTMO), a framework that reparameterizes pretrained neural networks into Matryoshka-friendly representations without additional training. PTMO comprises three dedicated algorithmic components: (i) identifying and partitioning the network variables into groups that admit function-preserving permutations or orthogonal transformations (MPIGs); (ii) applying composed importance-based transformation to MPIGs; and (iii) allocating heterogeneous widths across MPIGs via budget orchestration to construct nested subnetworks for multiple serving budgets. PTMO supports two complementary use cases. When the resulting subnetworks have meet the desired quality targets, they can be used directly for nested-width inference. When further adaptation is needed, PTMO provides a favorable initialization to accelerate the convergence of Matryoshka-aware training (MAT). Evaluations of convolutional networks, vision-language models, large language models, and diffusion language models across diverse applications, including generative recommendation, image classification, and common-sense reasoning, demonstrate the generality and efficacy of PTMO.",
+      "published": "2026-12-03T09:40:43Z",
+      "updated": "2026-12-03T09:40:43Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.05351v1",
+      "absUrl": "https://arxiv.org/abs/2612.05351v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.03849v1",
+      "title": "Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs",
+      "authors": [
+        "Hongxi Cui",
+        "Yijia Sun",
+        "Xuri Ge",
+        "Jiyuan Yang",
+        "Shiguang Wu",
+        "Zhumin Chen",
+        "Qiang Luo",
+        "Yiyu Wang",
+        "Ruiming Tang",
+        "Han Li",
+        "Xin Xin"
+      ],
+      "affiliations": [],
+      "abstract": "Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large Language Models (LLMs) for serendipitous recommendation, existing methods still fail to: (1) achieve low-latency exploration over a large scale of items due to the high cost of LLMs; and (2) effectively integrate serendipitous exploration with the exploitation of collaborative signals. To address the above limitations, we propose RESELL, a novel framework to improve sequential recommendation via reinforced serendipitous guidance from LLMs. Specifically, RESELL first utilizes a teacher LLM to perform serendipitous intent reasoning from historical interactions. Then, a student LLM is trained upon the reasoning trajectories and reinforcement learning (RL) based on the recall of serendipitous items. The student LLM then serves as the model to infer serendipitous user intents. Finally, a lightweight sequential recommender (e.g., SASRec) is fine-tuned through RL to align with the serendipitous intent guidance from the student LLM, successfully integrating serendipitous exploration with sequential collaborative signals. For serving, only the fine-tuned lightweight sequential recommender is utilized to generate recommendation,without any heavy LLM computation. Experiments on four real-world datasets show that RESELL effectively improves the sequential recommender, significantly boosting recommendation serendipity while maintaining superior overall accuracy. Codes are publicly accessible via https://github.com/hongxicui111-eng/RESELL.",
+      "published": "2026-12-02T13:48:21Z",
+      "updated": "2026-12-02T13:48:21Z",
       "categories": [
         "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.07425v2",
-      "absUrl": "https://arxiv.org/abs/2611.07425v2",
-      "industrySource": "Amazon"
+      "pdfUrl": "https://arxiv.org/pdf/2612.03849v1",
+      "absUrl": "https://arxiv.org/abs/2612.03849v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.03251v1",
+      "title": "Hierarchical Conditional Transition Memory for Generative Recommendation",
+      "authors": [
+        "Mingjia Yin",
+        "Hao Wang",
+        "Xinrui Miao",
+        "Luankang Zhang",
+        "Yawen Li",
+        "Feijiang Li",
+        "Peiwen Li",
+        "Xin Li",
+        "Enhong Chen"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommendation (GR) with Semantic-ID (SID) represents each item as a short sequence of semantic tokens. These tokens introduce dual-role dependencies: fine-grained token transitions capture reusable structures shared across instances, whereas next-item selection demands dynamic contextual inference over user history. Standard dense Transformers entangle both roles within uniform computations, lacking an explicit retrieval pathway for recurrent structural patterns. Our empirical investigation reveals that existing GR models fail to fully exploit such reusable transitions, hindering their representational capacity. To address this, we propose Hierarchical Conditional Transition Memory (HCTM), which decouples generation into retrieval-augmented transition lookup and context-dependent preference inference. HCTM integrates an encoder-side Item-Internal Token Memory with a decoder-side Prefix-Conditioned Transition Memory, fusing retrieved memories into hidden states via context-conditioned residual gating. Extensive experiments across three benchmark datasets demonstrate that HCTM consistently outperforms competitive baselines. In-depth analyses further confirm that the performance gains stem directly from selective transition retrieval, while the memory substantially accelerates training convergence.",
+      "published": "2026-12-02T06:27:58Z",
+      "updated": "2026-12-02T06:27:58Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.03251v1",
+      "absUrl": "https://arxiv.org/abs/2612.03251v1",
+      "industrySource": ""
     },
     {
       "id": "http://arxiv.org/abs/2612.01649v1",
@@ -1125,83 +1215,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.08790v1",
       "absUrl": "https://arxiv.org/abs/2611.08790v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.07588v1",
-      "title": "What Gets Hacked in a Collaborative Reward for LLM Recommenders: The Part That Does Not Depend on the User",
-      "authors": [
-        "Zhuangsheng Li",
-        "Liang Dong",
-        "Yu Wu",
-        "Dailin Li",
-        "Yu Xia",
-        "Yunhan C. Zhang",
-        "Rui Cai",
-        "Yi Wu",
-        "Julian McAuley"
-      ],
-      "affiliations": [],
-      "abstract": "Collaborative-filtering (CF) scores provide graded, personalized rewards for training large language model (LLM) recommenders through reinforcement learning. However, these rewards can cause exposure collapse: even though the CF model itself produces diverse top recommendations across users, an LLM optimized with its rewards concentrates on fewer items. We decompose each score into an item-mean component, the item's average CF score across user histories, and a residual component, the current user's score deviation from the average. Through controlled interventions, we identify the item-mean component as a contributor to exposure collapse. Accordingly, we propose two reward corrections: per-item centering removes each item's estimated mean score, while per-item standardization further rescales the residual using its estimated standard deviation. Experiments on two datasets with two identifier schemes show that both corrections substantially improve catalog coverage and exposure evenness. Compared with training on the uncorrected CF reward, our corrections increase the number of distinct items ranked first across users by up to $9.8\\times$, while maintaining comparable ranking accuracy. Code is available at https://anonymous.4open.science/r/LLM4Rec-CF-Bias-27EF/.",
-      "published": "2026-11-05T07:39:28Z",
-      "updated": "2026-11-05T07:39:28Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.07588v1",
-      "absUrl": "https://arxiv.org/abs/2611.07588v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.04715v1",
-      "title": "ZeroGR: Filtering-First Constrained Decoding for Generative Recommendation",
-      "authors": [
-        "Xiangrui Yang",
-        "Jiawei Yang",
-        "Liang Zeng",
-        "Daqian Ding",
-        "Ziqian Liu",
-        "Bing Tian",
-        "Cheng Peng",
-        "Yunfeng Zhao",
-        "Fangyu Zhang",
-        "Jiaqiang Liu",
-        "Xiao Liang",
-        "Yiming Qiu"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation is gaining traction in production, retrieving items by generating their identifiers one token at a time. The generated sequences must identify relevant catalog items, so constrained decoding couples relevance scoring with validity filtering. Because most possible sequences are invalid, scoring before filtering wastes computation on candidates that will be discarded. Our evaluation shows that filtering first can avoid this work with negligible impact on recommendation quality. We present ZeroGR, a filtering-first constrained decoding system for generative recommendation. ZeroGR uses a step-sliced filtering index to reduce GPU memory use by tailoring data representations to each decoding step. Its execution engine adopts shared-slot execution to accelerate data exchange across stages and hybrid projection to adapt computation to workload patterns, thereby reducing execution overhead. During index refreshes, ZeroGR applies layout-guided streaming construction to speed up updates and limit serving interference. Extensive evaluation shows that ZeroGR accelerates the filtering and scoring pipeline by up to $9.9\\times$ over representative baselines while reducing GPU index memory use and accelerating index reconstruction.",
-      "published": "2026-11-03T11:36:55Z",
-      "updated": "2026-11-03T11:36:55Z",
-      "categories": [
-        "cs.DB",
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.04715v1",
-      "absUrl": "https://arxiv.org/abs/2611.04715v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.03272v1",
-      "title": "Diverse-Teacher On-Policy Distillation for Generative Recommendation",
-      "authors": [
-        "Zhipeng Yi",
-        "Xinyu Lin",
-        "Minxuan Shan",
-        "Zipeng Chen",
-        "Yujiao Zhao",
-        "Chuanyu Xu",
-        "Wenjie Wang"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation generates the semantic ID (SID) of the next item from a user's interaction history. Existing training objectives mainly supervise target SID tokens, while on-policy distillation (OPD) provides denser supervision through a teacher's probability distribution over all tokens for more effective and efficient training. However, OPD can aggravate popularity bias: teacher feedback favors popular-item tokens, transferring this preference to the student, while student rollout favors popular items, leaving unpopular-item SID paths rarely generated and supervised. These two sources of bias reinforce each other and reduce recommendation diversity. We propose HERO, a diversity-aware OPD framework. Heterogeneous teacher distillation trains two teachers specializing in popular and unpopular items and routes each training sample to the teacher matching the popularity group of its ground-truth item. The student learns from the routed teacher's probability distribution along its own generated SIDs. Diversity-aware item rollout incorporates ground-truth SIDs of unpopular items into training, covering SID paths that the student rarely generates. Only the student is used for inference. Offline experiments on an industrial dataset and three public datasets further demonstrate its effectiveness, diversity, and robustness. Moreover, we deploy HERO in the \"Guess What You Like\" module on the 1688 homepage, where a 15-day online A/B test shows a 3.412% increase in gross merchandise value (GMV).",
-      "published": "2026-11-02T15:14:16Z",
-      "updated": "2026-11-02T15:14:16Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.03272v1",
-      "absUrl": "https://arxiv.org/abs/2611.03272v1",
       "industrySource": ""
     }
   ]
