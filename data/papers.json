@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-06T08:40:34Z",
-  "totalResults": 884,
+  "lastUpdated": "2026-12-07T09:39:42Z",
+  "totalResults": 885,
   "papers": [
     {
       "id": "http://arxiv.org/abs/2612.04884v1",
@@ -265,25 +265,28 @@
       "industrySource": "Uber"
     },
     {
-      "id": "http://arxiv.org/abs/2611.07866v1",
-      "title": "Do Recommenders Need to Think in Words? Latent Reasoning for Efficient LLM-Based Recommendation",
+      "id": "http://arxiv.org/abs/2612.07775v1",
+      "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
       "authors": [
-        "Hongyang Su",
-        "Beibei Kong",
-        "Lei Cheng",
-        "Chengxiang Zhuo",
-        "Zang Li"
+        "Zhe Li",
+        "Weiqin Yang",
+        "Bohao Wang",
+        "Haibo Xing",
+        "Tongya Zheng",
+        "Zulong Chen",
+        "Can Wang",
+        "Jiawei Chen"
       ],
       "affiliations": [],
-      "abstract": "LLM-based recommender systems increasingly generate chain-of-thought (CoT) text before each item prediction to activate the LLM's reasoning capacity, costing tens to hundreds of extra tokens per recommendation at inference. We ask whether inference-time reasoning artifacts (textual or latent) can be replaced by training-time supervision alone, without loss of accuracy. We propose LatentRec, a framework for LLM-based generative recommendation that replaces inference-time reasoning artifacts with training-time per-step head supervision. LatentRec has three components. A 2.5M-parameter Continuous Thought Module iterates K latent reasoning steps over the LLM's hidden state during training. Soft Token Selection bridges the ~14x norm gap between hidden states and input embeddings. A Per-step Reasoning Loss (PRL) supervises every intermediate state through the LLM's prediction head against the first token of the target Semantic ID. The trained LLM retains this accuracy without the module at inference, so the module can be discarded at deployment. On three Amazon benchmarks, LatentRec improves HR@10 by 4.0-5.0% (relative) over a CoT-distilled baseline at 18.3x lower latency (batch=1). Per-step training supervision consistently improves accuracy across three datasets, paid once at training rather than at every recommendation.",
-      "published": "2026-11-05T11:43:45Z",
-      "updated": "2026-11-05T11:43:45Z",
+      "abstract": "Generative recommendation (GR) represents each item as a sequence of discrete tokens and autoregressively generates the target item token by token. However, because standard autoregressive decoding is strictly forward-only, once an incorrect token is selected, the generation is irreversibly trapped in an erroneous branch, rendering the target item permanently unreachable. Notably, our empirical analysis reveals that over 80\\% of samples already go astray at the first token. While equipping decoding with a backtracking mechanism to step back from erroneous tokens is an intuitive remedy, realizing it in GR faces two primary challenges: backtracking probabilities are non-trivial to estimate, and explicit trial-and-error simulation incurs prohibitive latency while being incompatible with existing decoding strategies. To overcome these challenges, we propose \\textbf{BAD} (\\underline{\\textbf{B}}acktracking \\underline{\\textbf{A}}utoregressive \\underline{\\textbf{D}}ecoding), a plug-and-play and inference-efficient decoding framework. First, BAD freezes the pretrained backbone and attaches a lightweight backtracking head with $p$-aware reweighting to accurately estimate backtracking probabilities for high-forward-probability erroneous tokens. Second, BAD introduces implicit backtracking by modeling the step-wise backtracking process as a Markov chain and deriving a backtracking-aware forward probability from its closed-form stationary distribution, thereby avoiding sequential simulation while remaining fully compatible with standard decoding strategies such as beam search. Extensive offline evaluations across four datasets and three GR backbones demonstrate that BAD outperforms state-of-the-art baselines by an average of 4.44\\% with marginal overhead, and online A/B tests on a large-scale industrial platform confirm significant gains in key business metrics.",
+      "published": "2026-12-04T16:40:27Z",
+      "updated": "2026-12-04T16:40:27Z",
       "categories": [
-        "cs.CL"
+        "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.07866v1",
-      "absUrl": "https://arxiv.org/abs/2611.07866v1",
-      "industrySource": "Amazon"
+      "pdfUrl": "https://arxiv.org/pdf/2612.07775v1",
+      "absUrl": "https://arxiv.org/abs/2612.07775v1",
+      "industrySource": ""
     },
     {
       "id": "http://arxiv.org/abs/2612.05351v1",
