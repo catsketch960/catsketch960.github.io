@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-07T09:39:42Z",
-  "totalResults": 885,
+  "lastUpdated": "2026-12-08T11:46:26Z",
+  "totalResults": 887,
   "papers": [
     {
       "id": "http://arxiv.org/abs/2612.04884v1",
@@ -265,6 +265,52 @@
       "industrySource": "Uber"
     },
     {
+      "id": "http://arxiv.org/abs/2612.11277v1",
+      "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+      "authors": [
+        "Wei Yang",
+        "Zihan Lin",
+        "Yiqun Chen",
+        "Xiao Zhang",
+        "Rui Zhong",
+        "Jiaxin Mao",
+        "Cheng Chen",
+        "Huan Ren"
+      ],
+      "affiliations": [],
+      "abstract": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective recommendations, exposing a fundamental gap between preference cognition and decision competence. We argue that self-improving agentic recommendation requires transforming behavioral experience into evolving decision capabilities. To this end, we propose AgentCR, an experience-driven multi-agent learning framework that closes the loop between collaborative decision-making and competence acquisition. AgentCR generates recommendation experiences and improves through two complementary learning pathways: reflective experience retention, which distills behavioral experience into reusable preference knowledge and progressively evolves personalized cognition, and parametric experience internalization, which transforms behavioral outcomes into prior-preserving decision supervision to evolve the ranking policy. By reintegrating the acquired competence into collaborative decision-making, AgentCR connects the evolution of what agents know with the improvement of how they decide, advancing agentic recommendation from experience accumulation toward experience-driven self-improvement. Comprehensive experiments across public and industrial datasets demonstrate the effectiveness and generality of AgentCR. Behavioral analyses further reveal that competence acquisition transforms aggressive ranking revision into selective intervention, substantially reducing harmful decisions while retaining the ability to correct existing recommendation errors.",
+      "published": "2026-12-07T15:14:56Z",
+      "updated": "2026-12-07T15:14:56Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.11277v1",
+      "absUrl": "https://arxiv.org/abs/2612.11277v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.08742v1",
+      "title": "PAT: Popularity-Aware Tokenization for Generative Recommendation",
+      "authors": [
+        "Yue Pan",
+        "Weiqin Yang",
+        "Bohao Wang",
+        "Xinyu Wang",
+        "Jing Cao",
+        "Jiawei Chen"
+      ],
+      "affiliations": [],
+      "abstract": "Despite the effectiveness of generative recommendation via token-wise autoregressive generation, we find that it suffers from severe popularity bias, concentrating disproportionate exposure on popular items. Through systematic empirical analysis, we identify upstream token-level popularity bias as a key root cause: standard frequency-agnostic quantization maps popular items onto a narrow subset of semantic tokens, and the dominance of these tokens is further amplified during downstream generation. To address this issue at its source, we propose Popularity-Aware Tokenization (PAT), a backbone-agnostic framework that promotes higher popularity-weighted token entropy during tokenizer training. Because global token entropy over discrete assignments is non-differentiable in mini-batch training, PAT introduces a differentiable surrogate regularizer that tracks historical token popularity via an exponential moving average and guides local soft assignments away from over-concentrated tokens. Jointly optimizing this regularizer with the semantic reconstruction loss encourages a more balanced popularity allocation across semantically similar tokens while preserving representation fidelity. Operating strictly during upstream tokenization, PAT integrates seamlessly into existing generative recommendation backbones without altering model architectures or adding inference overhead. Extensive experiments across three public datasets and two representative backbones demonstrate the effectiveness of PAT in mitigating popularity bias while improving recommendation quality.",
+      "published": "2026-12-05T10:04:06Z",
+      "updated": "2026-12-05T10:04:06Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.08742v1",
+      "absUrl": "https://arxiv.org/abs/2612.08742v1",
+      "industrySource": ""
+    },
+    {
       "id": "http://arxiv.org/abs/2612.07775v1",
       "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
       "authors": [
@@ -289,7 +335,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2612.05351v1",
+      "id": "http://arxiv.org/abs/2612.05351v2",
       "title": "PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost",
       "authors": [
         "Tianyi Chen",
@@ -317,12 +363,12 @@
       "affiliations": [],
       "abstract": "Elastic Matryoshka inference allows a single deep neural network to activate subnetworks of different widths in a nested manner to accommodate varying serving budgets. However, constructing such nested networks typically requires costly specialized training. We introduce Post-Training Matryoshka Optimization (PTMO), a framework that reparameterizes pretrained neural networks into Matryoshka-friendly representations without additional training. PTMO comprises three dedicated algorithmic components: (i) identifying and partitioning the network variables into groups that admit function-preserving permutations or orthogonal transformations (MPIGs); (ii) applying composed importance-based transformation to MPIGs; and (iii) allocating heterogeneous widths across MPIGs via budget orchestration to construct nested subnetworks for multiple serving budgets. PTMO supports two complementary use cases. When the resulting subnetworks have meet the desired quality targets, they can be used directly for nested-width inference. When further adaptation is needed, PTMO provides a favorable initialization to accelerate the convergence of Matryoshka-aware training (MAT). Evaluations of convolutional networks, vision-language models, large language models, and diffusion language models across diverse applications, including generative recommendation, image classification, and common-sense reasoning, demonstrate the generality and efficacy of PTMO.",
       "published": "2026-12-03T09:40:43Z",
-      "updated": "2026-12-03T09:40:43Z",
+      "updated": "2026-12-05T09:08:17Z",
       "categories": [
         "cs.AI"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2612.05351v1",
-      "absUrl": "https://arxiv.org/abs/2612.05351v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.05351v2",
+      "absUrl": "https://arxiv.org/abs/2612.05351v2",
       "industrySource": ""
     },
     {
@@ -423,7 +469,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2612.00568v1",
+      "id": "http://arxiv.org/abs/2612.00568v2",
       "title": "Quantization Everywhere with Rotated Fourier Surrogate",
       "authors": [
         "Tianyi Chen",
@@ -443,6 +489,9 @@
         "Anil Ramakrishna",
         "Daqi Sun",
         "Mingfu Liang",
+        "Kavosh Asadi",
+        "Baekjin Kim",
+        "Loki Chen",
         "Chongyang Bai",
         "Henry Ma",
         "Zaiwei Zhang",
@@ -455,6 +504,9 @@
         "Zhe Xu",
         "Kevin Huang",
         "Brooke Bian",
+        "Zhe Xu",
+        "Jongwoo Ko",
+        "Pashmina Cameron",
         "Luming Liang",
         "Yuzhen Huang",
         "Shike Mei",
@@ -470,13 +522,13 @@
       "affiliations": [],
       "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
       "published": "2026-11-30T23:48:51Z",
-      "updated": "2026-11-30T23:48:51Z",
+      "updated": "2026-12-05T08:55:23Z",
       "categories": [
         "cs.LG",
         "cs.AI"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2612.00568v1",
-      "absUrl": "https://arxiv.org/abs/2612.00568v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.00568v2",
+      "absUrl": "https://arxiv.org/abs/2612.00568v2",
       "industrySource": ""
     },
     {
@@ -613,7 +665,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2611.36031v1",
+      "id": "http://arxiv.org/abs/2611.36031v2",
       "title": "Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation",
       "authors": [
         "Yufei Ye",
@@ -630,12 +682,12 @@
       "affiliations": [],
       "abstract": "Large language models equipped with Semantic IDs have enabled LLM-based generative recommendation by formulating next-item prediction as autoregressive token generation. Recent systems have begun to introduce CoT-style rationales into training, yet at the SFT stage their reasoning mode often lags behind direct prediction. We identify three causes: target-exposed CoT synthesis produces post-hoc rationales that are hard for the student to reproduce at inference; text-level CoT filters poorly reflect recommendation quality; and standard SFT dilutes supervision on the final target SID with long rationale tokens. We propose R$^2$-SFT, a reasoning-enhanced SFT framework for recommendation foundation models. R$^2$-SFT first synthesizes target-blind rationales from user history only, then uses a warm-up recommender as a SID-perplexity scorer to select rationales under a criterion aligned with the recommendation objective, and finally adds a target-aware loss that strengthens supervision on the recommended SID. Extensive experiments on RecIF-Bench demonstrate that R$^2$-SFT consistently enables reasoning-mode recommendation to surpass its non-reasoning counterpart at the SFT stage, and improves Pass@32 by 69\\% on average over the OpenOneRec-SFT reasoning baseline. Code is available at https://github.com/aboluo2003/R-2-SFT.",
       "published": "2026-11-26T12:51:42Z",
-      "updated": "2026-11-26T12:51:42Z",
+      "updated": "2026-12-07T03:48:16Z",
       "categories": [
         "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.36031v1",
-      "absUrl": "https://arxiv.org/abs/2611.36031v1",
+      "pdfUrl": "https://arxiv.org/pdf/2611.36031v2",
+      "absUrl": "https://arxiv.org/abs/2611.36031v2",
       "industrySource": ""
     },
     {
@@ -1164,60 +1216,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.10285v2",
       "absUrl": "https://arxiv.org/abs/2611.10285v2",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.09006v1",
-      "title": "Rethinking Latent Reasoning for Generative Recommendation: Beyond Teacher-Generated CoT and Recurrent Hidden-State Feedback",
-      "authors": [
-        "Yiwen Chen",
-        "Fuwei Zhang",
-        "Zehao Chen",
-        "Deqing Wang",
-        "Hehan Li",
-        "Peizhi Xu",
-        "Hanmeng Liu",
-        "Shuanglong Li",
-        "Xin Pei",
-        "Fuzhen Zhuang",
-        "Zhao Zhang"
-      ],
-      "affiliations": [],
-      "abstract": "Latent reasoning in generative recommendation faces two practical barriers: constructing teacher-generated chain-of-thought (CoT) supervision is costly, and recurrent hidden-state feedback requires a specialized execution loop. We revisit both the supervision source and the computation interface. A step-level diagnosis measures how recommendation CoT supports next-item prediction and trace coherence. In the analyzed traces, history analysis is the only step with positive mean contributions on both dimensions, while later preference and intent steps have negative mean answer contributions. Guided by this finding, we propose PHiT (Prefilled, History-Informed Thought Tokens), which learns intermediate states from semantic targets extracted directly from observed item histories. PHiT aggregates cached sparse item encodings to construct these targets and supervises the contextual states of distinct vocabulary thought tokens. All thought tokens are supplied together as ordinary input IDs during a single causal prefill, removing the need for recurrent final-state feedback. With supervised fine-tuning alone, PHiT outperforms the compared baselines across four recommendation benchmarks. Controlled ablations support the value of input-matched semantic supervision, while cost measurements show fast target construction with training time comparable to the recommendation-only thought-token baseline.",
-      "published": "2026-11-06T05:33:51Z",
-      "updated": "2026-11-06T05:33:51Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.09006v1",
-      "absUrl": "https://arxiv.org/abs/2611.09006v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.08790v1",
-      "title": "SteerGR: Steering Generative Recommendation via Sparse Autoencoders for Controllable Game Discovery",
-      "authors": [
-        "Sunkyung Lee",
-        "Xiaokai Wei",
-        "Da Long",
-        "Hyunsik Jeon",
-        "Jiajun Wu",
-        "Rithwik Seth",
-        "Jongwuk Lee",
-        "Michelle Gong",
-        "Gungor Polatkan"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation aims to predict item identifiers from user interaction histories, but explicit control over the properties of recommended items remains underexplored. A key challenge is to connect human-readable concepts to internal features whose interventions effectively change the recommended items. To address this, we propose Steerable Generative Recommender (SteerGR), a framework that uses sparse autoencoders for concept-level control in game discovery. SteerGR proceeds through three stages: (i) Concept Definition and Grounding for defining play concepts with an LLM; (ii) Feature Discovery and Selection for discovering candidate features by their concept associations and selecting one by its steering effect; and (iii) Sparse Feature Intervention for amplifying or suppressing selected features to steer recommendations without retraining the recommender. Extensive experiments with two industrial generative recommendation models on a real-world game dataset show that the selected features successfully steer recommendations toward or away from target concepts. We believe this work takes a first step to extend SAE-based steering from LLMs to industrial generative recommendation.",
-      "published": "2026-11-05T23:25:08Z",
-      "updated": "2026-11-05T23:25:08Z",
-      "categories": [
-        "cs.IR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.08790v1",
-      "absUrl": "https://arxiv.org/abs/2611.08790v1",
       "industrySource": ""
     }
   ]
