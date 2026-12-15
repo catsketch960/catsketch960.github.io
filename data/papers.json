@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-08T11:46:26Z",
-  "totalResults": 887,
+  "lastUpdated": "2026-12-15T20:08:02Z",
+  "totalResults": 894,
   "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.14249v1",
+      "title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation",
+      "authors": [
+        "Jie Zhao",
+        "Dengwei Feng",
+        "Ziyu Guan",
+        "Cai Xu"
+      ],
+      "affiliations": [],
+      "abstract": "Title-generating LLM recommenders use item titles as textual identifiers, raising the question of whether title style is associated with item exposure. In this paper, we study title-style exposure shifts, the systematic amplification or suppression of title-style groups relative to user-history and item-pool reference distributions. We develop an empirical audit that (1) constructs title-style groups based on part-of-speech patterns, syntactic structures, and learned style embeddings; (2) measures distribution-level output divergence from convex mixtures of behavioral and availability-based references; and (3) quantifies group-level amplification and suppression relative to these references. We further examine the robustness of these shifts across grouping granularities and their variation across rank bands, and assess whether item popularity can explain the observed shifts. Experimental results across three Amazon product domains reveal persistent title-style exposure shifts under all three style representations. These shifts are often strongest at rank 1 but remain present at lower ranks without a consistent decay pattern. Ground-truth distributions are not markedly closer to the outputs than these two references, providing little evidence that the observed shifts mirror the style composition of the correct next items. Moreover, popularity-based distributions remain close to the item-pool distribution and show limited directional agreement with model outputs. Our findings highlight title-style exposure shifts as a measurable phenomenon in title-generating recommenders, motivating further investigation into the factors associated with these shifts and their implications for recommendation quality.",
+      "published": "2026-12-09T03:27:49Z",
+      "updated": "2026-12-09T03:27:49Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.14249v1",
+      "absUrl": "https://arxiv.org/abs/2612.14249v1",
+      "industrySource": "Amazon"
+    },
     {
       "id": "http://arxiv.org/abs/2612.04884v1",
       "title": "Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation",
@@ -189,80 +209,93 @@
       "industrySource": "Amazon"
     },
     {
-      "id": "http://arxiv.org/abs/2611.12814v1",
-      "title": "Curbside Chatbots: Auditing the Mental Health Interventions Large Language Models Recommend to Clinicians, Caregivers, and Patients",
+      "id": "http://arxiv.org/abs/2612.21865v1",
+      "title": "Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation",
       "authors": [
-        "Matthew Flathers",
-        "Jill Noorily",
-        "Phuong Anh Nguyen",
-        "Mark Kalinich",
-        "Mina Fallah",
-        "Victoria Lisowski",
-        "Christine Shi",
-        "Rebekah M. Bodner",
-        "Anna Simms",
-        "Mihika Hete",
-        "Meiting Chen",
-        "Samuel K. Powell",
-        "Tatum Williamson",
-        "Laura Ospina-Pinillos",
-        "Haruka Notsu",
-        "Julian Herpertz",
-        "John Torous"
+        "Yuhao Ke",
+        "Hongsen Chen",
+        "Jingye Li",
+        "Xinbo Chen",
+        "Binquan Wu",
+        "Boyuan Li",
+        "Bin Deng",
+        "Xidi Cai",
+        "Shaowei Zhang",
+        "Qianli Ma"
       ],
       "affiliations": [],
-      "abstract": "Users are asking language models mental health questions and are receiving answers. We audited what 41 language models recommend to users when the same clinical information reaches them from three footings: a clinician describing a patient, a caregiver describing a loved one, or a person describing themselves. Across 19 case vignettes and five questions, we collected 35,055 free-text responses, extracted every intervention named with a validated judge, and had 29 models rate the full option lists on a seven-point Likert scale for the same cases. Models largely recommend what they rate well, with recommendation behavior differing by footing, and many models offering clinicians a consultation-style response and lay users hedged, simplified advice. When asked about recommendations for a specific intervention type, models more often named options they themselves rated below zero as initial choices, usually with conditions attached. We will release the instrument, code, and full corpus on publication as a living audit.",
-      "published": "2026-11-09T18:19:30Z",
-      "updated": "2026-11-09T18:19:30Z",
+      "abstract": "Autoregressive generative recommendation (AGR) based on semantic IDs (SIDs) promotes knowledge sharing and generalization via shared tokens but may hinder transition pattern memorization due to weaker item distinctions. Meanwhile, most recommendations involve unseen transitions, which models predict far less accurately than seen ones, making generalization crucial to overall performance. To this end, we propose TMGRec, comprising TMGRec-B and a collaborative retrieval-augmented generation module CRAG. In TMGRec-B, we encode user histories with textual soft tokens and condense them into a generalizable global semantic interest driven by query-based aggregation and semantic contrastive learning. Guided by this interest, the decoder models local collaborative transitions using the SIDs of recently interacted items as its conditional prefix to enhance memorization. Furthermore, CRAG organizes each training sample's semantic interest, target item, and model predictions into a retrievable collaborative memory bank. Through local and global retrieval, it expands the candidate space and then adaptively integrates collaborative evidence based on relevance, reliability, and prediction confidence to enhance predictions. By jointly enhancing transition pattern memorization and generalization, TMGRec outperforms 26 baselines across 4 datasets, achieving a 26.4% relative gain in N@10 over the strongest baseline. Moreover, CRAG is a plug-and-play module applicable across diverse recommendation models. Code is available at https://anonymous.4open.science/r/AllRec_TMGRec-8C06/.",
+      "published": "2026-12-14T09:56:54Z",
+      "updated": "2026-12-14T09:56:54Z",
       "categories": [
-        "cs.CY",
-        "cs.CL",
-        "cs.HC"
+        "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.12814v1",
-      "absUrl": "https://arxiv.org/abs/2611.12814v1",
-      "industrySource": "Microsoft"
+      "pdfUrl": "https://arxiv.org/pdf/2612.21865v1",
+      "absUrl": "https://arxiv.org/abs/2612.21865v1",
+      "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2611.11549v1",
-      "title": "Not All Branches Are Equal: Adaptive Semantic ID Construction for Generative Recommendation",
+      "id": "http://arxiv.org/abs/2612.20909v1",
+      "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
       "authors": [
-        "Guy Hadad",
-        "Haggai Roitman",
-        "Bracha Shapira"
+        "Sirui Chen",
+        "Yi Xu",
+        "Hao Deng",
+        "Yuan Gao",
+        "Yu Zhang",
+        "Xiaoyi Zeng",
+        "Jinxin Hu",
+        "Can Wang",
+        "Jiawei Chen"
       ],
       "affiliations": [],
-      "abstract": "Generative recommendation models represent items as sequences of discrete tokens known as semantic IDs. Existing approaches derive these identifiers using residual or hierarchical vector quantization, assuming that tokens carry independent semantic meaning across quantization levels. Revisiting this assumption, we argue that semantic IDs should behave as hierarchical paths where each token's meaning is conditioned on its prefix. This highlights a mismatch between conventional fixed-codebook quantization and the hierarchical structure implicitly learned by generative recommenders. Motivated by this insight, we propose Adaptive Silhouette Tree (AST), a top-down divisive clustering method that constructs semantic IDs as paths within a tree structure. Unlike prior methods with fixed branching factors, AST dynamically determines the number of branches at each node by maximizing the silhouette coefficient, enabling finer partitions in dense regions and compact groupings in homogeneous ones. We further introduce constrained variants that enforce minimum probability mass during splitting to improve supervision for long-tail items. Extensive experiments on five Amazon Review datasets of varying sizes and domains show that AST significantly outperforms strong baselines. These results demonstrate that aligning semantic ID construction with the inherent hierarchical structure of generative recommenders leads to more effective recommendations.",
-      "published": "2026-11-08T18:48:09Z",
-      "updated": "2026-11-08T18:48:09Z",
+      "abstract": "Generative recommendation (GR) assigns each item a discrete Semantic ID (SID) via vector quantization and autoregressively predicts user preferences. However, existing quantization methods optimize purely pointwise reconstruction objectives, entirely ignoring the pairwise relational topology between items that is fundamental to recommendation quality. We propose TopoSID, a topological pairwise alignment framework for SID construction that explicitly injects inter-item relational structure into the discrete token space. TopoSID constructs an interaction graph and an attribute graph to capture collaborative and attribute-based item relationships, and defines a parameter-free multi-order topological similarity score that captures structural information theoretically equivalent to GCN propagation, yet avoids the optimization conflicts and scalability bottlenecks of jointly training a graph network. This score is then used as pairwise alignment objectives, supervising SID similarities to reflect high-order graph topology. Extensive experiments demonstrate that TopoSID generally improves recommendation quality across multiple tokenizer backbones, and an online A/B test on an advertising platform confirms significant gains in revenue (+1.77%), ROI (+2.90%), and GMV (+4.64%) with zero additional inference latency.",
+      "published": "2026-12-13T15:59:04Z",
+      "updated": "2026-12-13T15:59:04Z",
       "categories": [
         "cs.IR",
         "cs.LG"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.11549v1",
-      "absUrl": "https://arxiv.org/abs/2611.11549v1",
-      "industrySource": "Amazon"
+      "pdfUrl": "https://arxiv.org/pdf/2612.20909v1",
+      "absUrl": "https://arxiv.org/abs/2612.20909v1",
+      "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2611.10357v3",
-      "title": "LEGIT: Live Eligibility Gating over Identifier Tries for Constrained Decoding of Heterogeneous Pages",
+      "id": "http://arxiv.org/abs/2612.19841v1",
+      "title": "Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation",
       "authors": [
-        "Felix Fang",
-        "Zheng Liu",
-        "Robert Saliba"
+        "Ziyun Huang"
       ],
       "affiliations": [],
-      "abstract": "A generative recommender names each candidate with a short token sequence, a Semantic ID, and recommends by generating those tokens. Some generative recommenders, including the Uber Eats search engine we are building, write a whole results page, stores with their menu items, in one decoding pass. Every Semantic ID on such a page must name a real store or item that is eligible for the search, such as a store that delivers to the user's location, and that is not already on the page. Each item must also belong to the store above it. A trie over the catalog keeps identifiers real, but eligibility and repetition change with every request and token, and the grammar-constrained decoder we tried could not enforce these changing rules exactly and quickly. We call this constraint LEGIT, for live eligibility gating over identifier tries. Numbering trie leaves depth first turns each rule into a range lookup over one store trie and one item trie, and every generated page passes an independent catalog check. On one NVIDIA B200 GPU with one or two requests per decode step, a direct implementation that walks the trie on the GPU makes each token about 5 times as slow as unconstrained decoding. Across 36 implementations, hardware counters and ablations are consistent with kernel launches and CPU-GPU waits as the source of this slowdown. Our fastest implementation walks the trie on the CPU while the GPU runs the model, needs no custom kernel, and cuts time per output token by 65.9 percent against the direct GPU implementation, to about 1.7 times the unconstrained cost. This implementation is also the fastest on a page layout that puts each item before its store.",
-      "published": "2026-11-07T00:41:50Z",
-      "updated": "2026-11-17T17:45:22Z",
+      "abstract": "Generative recommendation has become an important direction in recommender systems. During reinforcement learning (RL) alignment of end-to-end generative recommenders, however, low signal-to-noise ratios and sparse rewards limit the gains from RL. The prevailing view is that these difficulties can be addressed by improving RL algorithms or by using a ranking model to provide additional supervision. Our main theorem shows that, for a range of RL algorithms including GRPO, supervised fine-tuning can fully reproduce their effects in no-thinking generative recommenders at substantially lower cost. Its weights are given by a function that depends solely on the probabilities of trajectories with nonzero reward. We call this family of methods Lim-PO. Our experiments demonstrate significant gains in both training performance and efficiency. These results suggest a new approach to designing post-training algorithms for generative recommendation.",
+      "published": "2026-12-12T10:35:35Z",
+      "updated": "2026-12-12T10:35:35Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.19841v1",
+      "absUrl": "https://arxiv.org/abs/2612.19841v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.17611v1",
+      "title": "Factorizing Sequences for Generative Recommendation",
+      "authors": [
+        "Ahmad Bin Rabiah",
+        "Xiangyi Chen",
+        "Julian McAuley"
+      ],
+      "affiliations": [],
+      "abstract": "A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
+      "published": "2026-12-10T20:00:08Z",
+      "updated": "2026-12-10T20:00:08Z",
       "categories": [
         "cs.IR",
-        "cs.LG",
-        "cs.PF"
+        "cs.LG"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.10357v3",
-      "absUrl": "https://arxiv.org/abs/2611.10357v3",
-      "industrySource": "Uber"
+      "pdfUrl": "https://arxiv.org/pdf/2612.17611v1",
+      "absUrl": "https://arxiv.org/abs/2612.17611v1",
+      "industrySource": ""
     },
     {
       "id": "http://arxiv.org/abs/2612.11277v1",
@@ -830,7 +863,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2611.23339v1",
+      "id": "http://arxiv.org/abs/2611.23339v2",
       "title": "Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference",
       "authors": [
         "Shing Wai Pun",
@@ -843,13 +876,13 @@
       "affiliations": [],
       "abstract": "Generative recommendation (GR) inference differs substantially from conventional LLM serving, featuring long input sequences, wide beam search, and only a few fixed output tokens. Existing LLM serving engines such as vLLM process beams as batched independent sequences, causing redundant KV cache accesses over the shared prompt prefix. Furthermore, vLLM executes each beam search generation step as a separate engine invocation, incurring host-side beam processing overhead between decoding steps and substantial runtime KV block management in PagedAttention. Using Tree Attention, we concatenate beams along the sequence dimension to eliminate redundant KV accesses, and further optimize execution through pre-generated partial-attention masks, static KV cache allocation, loop-unrolled generation dispatch, TorchAir graph compilation, automatic operator fusion, and vocabulary-constrained decoding. Without the use of custom kernels, our approach reduces end-to-end latency by up to 25x over vLLM on Ascend NPUs, and achieves generation latency comparable to a SOTA solution using custom kernels, showing that the generation pipeline should be optimized holistically before resorting to custom kernel development.",
       "published": "2026-11-17T07:14:52Z",
-      "updated": "2026-11-17T07:14:52Z",
+      "updated": "2026-12-08T03:33:35Z",
       "categories": [
         "cs.LG",
         "cs.AI"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.23339v1",
-      "absUrl": "https://arxiv.org/abs/2611.23339v1",
+      "pdfUrl": "https://arxiv.org/pdf/2611.23339v2",
+      "absUrl": "https://arxiv.org/abs/2611.23339v2",
       "industrySource": ""
     },
     {
@@ -1169,53 +1202,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.15154v1",
       "absUrl": "https://arxiv.org/abs/2611.15154v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.12296v1",
-      "title": "RecoGEM: A Serving System for Production-Scale Generative Recommendation",
-      "authors": [
-        "Xiangrui Yang",
-        "Yunfeng Zhao",
-        "Jiawei Yang",
-        "Fangyu Zhang",
-        "Enrui Zhao",
-        "Liang Zeng",
-        "Cheng Peng",
-        "Minhui Xie",
-        "Jiaqiang Liu",
-        "Xiao Liang",
-        "Yiming Qiu"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation (GR) is moving industrial recommender systems (RecSys) from scoring candidate items to autoregressively generating item identifiers. This shift promises higher recommendation quality, but makes serving substantially harder: each request executes a short sequence of dependent decoding steps that explore a large item space and select promising candidates on the latency-critical path. GR not only creates structural mismatches with conventional RecSys pipelines, but also challenges the architectural and optimization assumptions of LLM serving stacks, making direct adoption of existing systems difficult. We present RecoGEM, our production GR serving system. RecoGEM uses a runtime--engine decoupling architecture to move GR-specific serving responsibilities, such as candidate-state transitions and live artifact updates, to a dedicated runtime. Its execution engine exploits GR's short token sequences, large candidate populations, and predictable step shapes to optimize self-attention, candidate selection, and execution planning. RecoGEM has been deployed for over nine months across our production lines, serving applications with hundreds of millions of users and supporting more than ten GR model families. On our OneModel production workloads, RecoGEM reaches over 1,000 QPS per serving instance with P99 latency below 35 ms and a 2.88$\\times$ throughput improvement over representative baselines.",
-      "published": "2026-11-09T12:20:07Z",
-      "updated": "2026-11-09T12:20:07Z",
-      "categories": [
-        "cs.DC",
-        "cs.AI",
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.12296v1",
-      "absUrl": "https://arxiv.org/abs/2611.12296v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.10285v2",
-      "title": "FAIDER: Fairness-Aware Item-Level Decoding for Large Language Model Recommenders",
-      "authors": [
-        "Ziwei Wu",
-        "Jingrui He"
-      ],
-      "affiliations": [],
-      "abstract": "Large language model (LLM) recommenders can produce semantically different recommendations when a user's protected attribute changes, even if the interaction history remains fixed. Controlling this disparity is challenging when model weights and full-vocabulary logits are inaccessible. We propose FAIDER (Fairness-Aware Item-level DEcoding for Recommendation), which incorporates fairness into list construction by selecting complete item candidates rather than manipulating token-level logits or repeatedly repairing finished outputs. The central idea is to separate the operational criterion for a violation from how strongly generation is constrained. Conformal-inspired empirical calibration fixes a cross-group semantic-disparity threshold, while online decoding applies either hard filtering or a soft penalty adjusted through dual-inspired feedback to target a prescribed violation rate. Separately, we establish a pathwise guarantee: under a uniform enforceability assumption, the soft decoder's empirical violation rate exceeds its target by at most $O(1/T)$. Experiments across recommendation benchmarks and LLM backbones show that Soft FAIDER improves both measured semantic fairness and ranking quality over the evaluated prompt-repair baselines. It also generally achieves a more favorable fairness-utility balance than the hard variant, indicating that stricter per-recommendation constraints do not necessarily yield lower measured disparity.",
-      "published": "2026-11-06T22:31:29Z",
-      "updated": "2026-11-10T11:21:43Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.10285v2",
-      "absUrl": "https://arxiv.org/abs/2611.10285v2",
       "industrySource": ""
     }
   ]
