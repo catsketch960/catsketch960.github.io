@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15T20:08:02Z",
-  "totalResults": 894,
+  "lastUpdated": "2026-12-18T06:23:55Z",
+  "totalResults": 895,
   "papers": [
     {
       "id": "http://arxiv.org/abs/2612.14249v1",
@@ -209,6 +209,28 @@
       "industrySource": "Amazon"
     },
     {
+      "id": "http://arxiv.org/abs/2612.28748v1",
+      "title": "Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective",
+      "authors": [
+        "Yu Wang",
+        "Yonghui Yang",
+        "Le Wu",
+        "Pengyang Shao",
+        "Yunshan Ma",
+        "Richang Hong"
+      ],
+      "affiliations": [],
+      "abstract": "Modern generative recommendation (GR) is largely built around generalization: semantic IDs (SIDs) allow related items to share discrete tokens and transfer knowledge across items. Yet generalization alone is insufficient for recommendation: when interaction patterns recur across users, effectively reusing such recurring knowledge is equally important. This raises a key question: when should a generative recommender generalize, and when should it remember? We revisit GR from a data-centric perspective by distinguishing interaction instances according to whether their target transitions are supported by recurring cross-user behaviors, yielding memory and generalization subsets. Our analysis shows that memory specialization improves performance on the memory subset at the cost of generalization and overall performance, while gradients from the two subsets frequently conflict. To address this trade-off, we propose MemOPSD, a memory-driven on-policy self-distillation framework. MemOPSD trains a memory-specialized teacher on recurring interactions and selectively transfers its knowledge only to memory samples while retaining the original GR objective on all training instances, strengthening memory without indiscriminately imposing memory-oriented supervision on generalization data. Since conventional distillation relies on fixed prefixes that differ from student-generated states at inference time, MemOPSD further performs on-policy distillation along student-generated SID trajectories, transferring memory knowledge at the states actually visited by the student. Extensive experiments on three benchmark datasets and four GR backbones demonstrate consistent improvements in overall and memory recommendation performance. The code is available at https://github.com/wangyu0627/MemOPSD.",
+      "published": "2026-12-17T14:13:29Z",
+      "updated": "2026-12-17T14:13:29Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.28748v1",
+      "absUrl": "https://arxiv.org/abs/2612.28748v1",
+      "industrySource": ""
+    },
+    {
       "id": "http://arxiv.org/abs/2612.21865v1",
       "title": "Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation",
       "authors": [
@@ -235,7 +257,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2612.20909v1",
+      "id": "http://arxiv.org/abs/2612.20909v2",
       "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
       "authors": [
         "Sirui Chen",
@@ -251,13 +273,13 @@
       "affiliations": [],
       "abstract": "Generative recommendation (GR) assigns each item a discrete Semantic ID (SID) via vector quantization and autoregressively predicts user preferences. However, existing quantization methods optimize purely pointwise reconstruction objectives, entirely ignoring the pairwise relational topology between items that is fundamental to recommendation quality. We propose TopoSID, a topological pairwise alignment framework for SID construction that explicitly injects inter-item relational structure into the discrete token space. TopoSID constructs an interaction graph and an attribute graph to capture collaborative and attribute-based item relationships, and defines a parameter-free multi-order topological similarity score that captures structural information theoretically equivalent to GCN propagation, yet avoids the optimization conflicts and scalability bottlenecks of jointly training a graph network. This score is then used as pairwise alignment objectives, supervising SID similarities to reflect high-order graph topology. Extensive experiments demonstrate that TopoSID generally improves recommendation quality across multiple tokenizer backbones, and an online A/B test on an advertising platform confirms significant gains in revenue (+1.77%), ROI (+2.90%), and GMV (+4.64%) with zero additional inference latency.",
       "published": "2026-12-13T15:59:04Z",
-      "updated": "2026-12-13T15:59:04Z",
+      "updated": "2026-12-15T09:59:02Z",
       "categories": [
         "cs.IR",
         "cs.LG"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2612.20909v1",
-      "absUrl": "https://arxiv.org/abs/2612.20909v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.20909v2",
+      "absUrl": "https://arxiv.org/abs/2612.20909v2",
       "industrySource": ""
     },
     {
@@ -1181,27 +1203,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.16159v1",
       "absUrl": "https://arxiv.org/abs/2611.16159v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.15154v1",
-      "title": "SciSelect-Gym: An Environment and Benchmark for Active Learning and Bayesian Optimization Configuration Selection",
-      "authors": [
-        "Ying-Peng Tang",
-        "Tianle Zhang",
-        "Wanlong Fang",
-        "Ng Jing Xiang",
-        "Alvin Chan"
-      ],
-      "affiliations": [],
-      "abstract": "In many scientific tasks, scientists repeatedly choose a small set of candidates to test, learn from the results, and use the observations to guide the next selection. Methods based on active learning~(AL) or Bayesian optimization~(BO) have been proposed for these iterative screening campaigns with a surrogate model. Yet, selecting the surrogate model and acquisition function for a new dataset remains challenging due to limited empirical evidence, while the effectiveness of large language models (LLMs) in making such decisions remains unclear. To address these gaps, we introduce SciSelect-Gym, an environment for simulating AL/BO data selection campaigns and evaluating configuration choices. We conducted simulations of AL/BO data selection campaigns across several settings and more than 100 molecular datasets. Using completed simulation campaigns as context improves LLM recommendation shortlists on held-out datasets more consistently than it improves the quality of their first choice. SciSelect-Gym provides a simulation platform and recommendation protocols for learning how to choose configurations before an acquisition campaign. An implemented agent use case connects these campaign records and simulation tools to LLM-generated configuration-selection policies. The code is provided as supplementary material.",
-      "published": "2026-11-11T07:50:14Z",
-      "updated": "2026-11-11T07:50:14Z",
-      "categories": [
-        "cs.CE"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.15154v1",
-      "absUrl": "https://arxiv.org/abs/2611.15154v1",
       "industrySource": ""
     }
   ]
