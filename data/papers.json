@@ -1,7 +1,117 @@
 {
-  "lastUpdated": "2026-12-18T06:23:55Z",
-  "totalResults": 895,
+  "lastUpdated": "2026-12-24T07:14:09Z",
+  "totalResults": 910,
   "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.35210v1",
+      "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
+      "authors": [
+        "Kaifeng Guo",
+        "Yu Rong",
+        "Yukang Liang",
+        "Jingtong Gao",
+        "Wenlin Zhang",
+        "Xialong Liu",
+        "Peng Jiang",
+        "Qingpeng Cai",
+        "Xiangyu Zhao"
+      ],
+      "affiliations": [],
+      "abstract": "Optimizing long-term user engagement poses a fundamental credit assignment problem in generative recommendation. Generative recommenders make decisions one token at a time, yet the effects of these decisions unfold over an entire session. Assigning the same credit to every token can therefore reinforce poor decisions on a successful page and penalize useful decisions on a page that performs poorly overall. To this end, we propose Session-to-Token Policy Optimization (S2T-PO), a post-training framework that connects session-level feedback to individual token decisions. Specifically, S2T-PO traces how each token in an item's semantic identifier (SID) contributes to the estimated long-term value of a page. This pathwise credit assignment allows the model to reinforce useful decisions even on less preferred pages while preserving the overall advantage of each page. Compared with the strongest baseline in each setting, S2T-PO improves Total Reward by 2.38%-3.94% on three KuaiSim benchmarks and Exit Page by 1.69%-3.46% on two Agent4Rec benchmarks. In a seven-day A/B test at Kuaishou, Advertiser Value rose by 2.56% for ads in mini-games and 9.36% for ads in the novel reader. Since September 2026, S2T-PO has been fully deployed across multiple advertising scenarios at Kuaishou, serving over 300 million ad retrieval requests per day on advertising inventory with daily ad spend exceeding RMB 10 million.",
+      "published": "2026-12-21T16:57:39Z",
+      "updated": "2026-12-21T16:57:39Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.35210v1",
+      "absUrl": "https://arxiv.org/abs/2612.35210v1",
+      "industrySource": "Kuaishou"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.34367v1",
+      "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
+      "authors": [
+        "Yuqi Lu",
+        "Jiayuan Ma",
+        "Jiajun Sun",
+        "Chenrui Wang",
+        "Jianrui Shi",
+        "Jing Li"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommendation with explicit reasoning typically relies on sequence-level reinforcement learning, where a single outcome-level advantage is broadcast to all tokens in a rollout. However, for hierarchical Semantic IDs (SIDs), such coarse-grained supervision can induce conflicting credit signals: incorrect suffix decisions may be reinforced by positive advantages, while correct prefix decisions may be suppressed by negative ones. To address this issue, we propose \\textbf{DG-HCA}, a Dual-Granularity Hierarchical Credit Assignment framework for reasoning-based generative recommendation. DG-HCA grounds policy optimization in retrieval feedback from Constrained Beam Search and decomposes credit at two complementary granularities. At the reasoning-trajectory level, Ranking-Driven Reasoning Credit evaluates trajectories according to their retrieval quality. At the SID-action level, Target-Path SID Credit performs relative credit assignment over hierarchical decisions along the ground-truth path, while Target-Path Recovery provides additional supervision when Beam Search deviates from the target SID. Extensive experiments on three public Amazon datasets demonstrate that DG-HCA achieves competitive recommendation performance and obtains the best NDCG@10 on all three datasets. Ablation studies further verify the effectiveness of SID-level credit assignment and Target-Path Recovery. These results highlight the importance of aligning reinforcement-learning credit with the structured generation process in reasoning-based generative recommendation.",
+      "published": "2026-12-21T09:24:04Z",
+      "updated": "2026-12-21T09:24:04Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.34367v1",
+      "absUrl": "https://arxiv.org/abs/2612.34367v1",
+      "industrySource": "Amazon"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.31020v1",
+      "title": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
+      "authors": [
+        "Zhiyi Shi",
+        "Xi Zhu",
+        "Kwan Kin Chan",
+        "Weijing Cheng",
+        "Ze Chen",
+        "Colin Zhuge-Mao",
+        "Bingxuan Li",
+        "Yuyang Ye",
+        "Shichao Zhu",
+        "Jimeng Sun",
+        "Quanzheng Li"
+      ],
+      "affiliations": [],
+      "abstract": "Recommendation agents can draw on user histories, item catalogs, and external tools to satisfy complex user requests. Their task is not merely to rank plausible items, but to construct recommendation sets that jointly satisfy constraints grounded in distributed evidence. End-to-end success alone cannot reveal whether an agent correctly grounded these constraints, constructed a compliant set, or recovered from an earlier error. We introduce MosaicRec, a benchmark that separates the post-retrieval recommendation pipeline into specification grounding and set construction, enabling separate evaluation of each stage and diagnosis of their interaction. It targets explicit requests that have a single executable reading, and it measures compliance with the request rather than preference alignment. MosaicRec contains held-out tasks from Goodreads and an independently constructed Amazon split, each paired with a solver-certified feasible specification. Its constraints include personalized predicates that require joining user histories with catalog metadata. The evaluation crosses predicted and gold specifications with language-model and exact constructors, checks specification safety through counterexample search, and compares model-generated recommendations with exact execution of the same cached specifications. This design reveals stage-specific weaknesses and cross-stage interaction. Under identical common gold specifications, Gemma 4 31B substantially outperforms a similar-sized Qwen3-32B model, revealing a gap in constrained set construction. Separately evaluating intermediate specifications and final recommendations shows that a model constructor that retains the original request and tools can return valid recommendations even when its written specification is unsafe; for GPT-5.6-sol, replacing this stage with exact execution of its predicted specifications reduces end-to-end success.",
+      "published": "2026-12-18T15:54:25Z",
+      "updated": "2026-12-18T15:54:25Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.31020v1",
+      "absUrl": "https://arxiv.org/abs/2612.31020v1",
+      "industrySource": "Meta"
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.29693v1",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "authors": [
+        "Wenhan Gao",
+        "Jiarui Feng",
+        "Alvin Chen",
+        "Jian Luo",
+        "Ruichen Xu",
+        "Wenyu Wang",
+        "Limei Wang",
+        "Junjie Yang",
+        "Dongqi Fu",
+        "Chenglin Wei",
+        "Tao Jia",
+        "Ke Pan",
+        "Li Yu",
+        "Sri Reddy",
+        "Jerry Fu",
+        "Nipun Mathur",
+        "Hong Li",
+        "Lars Backstrom"
+      ],
+      "affiliations": [],
+      "abstract": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
+      "published": "2026-12-17T21:33:09Z",
+      "updated": "2026-12-17T21:33:09Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.29693v1",
+      "absUrl": "https://arxiv.org/abs/2612.29693v1",
+      "industrySource": "Amazon"
+    },
     {
       "id": "http://arxiv.org/abs/2612.14249v1",
       "title": "Auditing Title-Style Exposure Shifts in LLM Recommenders with Item Title Generation",
@@ -185,28 +295,242 @@
       "industrySource": "Amazon"
     },
     {
-      "id": "http://arxiv.org/abs/2611.22410v1",
-      "title": "More Than a Score: Reinforcement Learning with Verbalized Feedback for Generative Recommendation",
+      "id": "http://arxiv.org/abs/2612.37739v1",
+      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
       "authors": [
-        "Zipeng Chen",
-        "Xinyu Lin",
-        "Yuliang Sun",
-        "Sheng Zhang",
-        "Zeyu Wang",
-        "Xiaowen Shi",
-        "Junwei Pan",
-        "Chengguo Yin"
+        "Chengkai Liu",
+        "Jianling Wang",
+        "Kai Yin",
+        "Lingfeng Shi",
+        "James Caverlee"
       ],
       "affiliations": [],
-      "abstract": "Large language models (LLMs) are increasingly used for generative recommendation, where recommended items are generated directly from users' interaction histories. To further improve recommendation quality, reinforcement learning (RL) has been applied to align these models with recommendation objectives. However, existing RL methods rely on scalar rewards to implicitly guide exploration. These rewards do not specify which aspects of a candidate conflict with the user's preferences or how the next candidate should differ. To address this gap, we propose VerRec, a verbalized feedback-guided RL framework for generative recommendation. Specifically, a user simulator generates personalized verbalized feedback based on the user's historical preferences and the candidate item profile. The policy uses this feedback to produce refined recommendations. Original and refined candidates form an expanded group and are jointly optimized with group relative policy optimization. The user simulator is only required during training and is removed at inference time. Experiments on three Amazon review datasets with two generative recommendation backbones demonstrate that VerRec improves recommendation accuracy and ranking quality. Further analyses show that verbalized guidance encourages exploration of more diverse candidates and helps the policy discover more rewarding recommendations during training.",
-      "published": "2026-11-17T08:47:30Z",
-      "updated": "2026-11-17T08:47:30Z",
+      "abstract": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two conflicting preference dynamics: stable long-term preferences and volatile short-term interests. We propose PMFlow, a Personalized Multi-Flow matching framework for sequential recommendation that addresses both issues. PMFlow initializes generation from a Personalized Prior derived from the user's history, which shortens the flow trajectory, and models these dual preference dynamics with a Multi-Flow Architecture: a Global Preference Flow for long-term taste and an Instant Interest Flow for immediate, context-driven transitions. Fusing the two flows at inference balances historical consistency with immediate context. Experiments on four benchmark datasets show that PMFlow consistently outperforms state-of-the-art discriminative, diffusion-based, and flow-based baselines.",
+      "published": "2026-12-22T18:58:13Z",
+      "updated": "2026-12-22T18:58:13Z",
       "categories": [
         "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.22410v1",
-      "absUrl": "https://arxiv.org/abs/2611.22410v1",
-      "industrySource": "Amazon"
+      "pdfUrl": "https://arxiv.org/pdf/2612.37739v1",
+      "absUrl": "https://arxiv.org/abs/2612.37739v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.37726v1",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "authors": [
+        "Mona Schirmer",
+        "Edward Eichhorn",
+        "Metod Jazbec",
+        "Eric Nalisnick",
+        "Michael Muthukrishna"
+      ],
+      "affiliations": [],
+      "abstract": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, however, 30% of tools in 2027 cannot be traced to a recent paper that popularized them, suggesting that LLMs recommended them. We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them. Our findings suggest that LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods.",
+      "published": "2026-12-22T18:55:53Z",
+      "updated": "2026-12-22T18:55:53Z",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.37726v1",
+      "absUrl": "https://arxiv.org/abs/2612.37726v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.36146v1",
+      "title": "Scale-aware Identifiers for Generative Recommendation",
+      "authors": [
+        "Peiyao Xiao",
+        "Juan Zha",
+        "Zheng Li",
+        "Huiyuan Chen",
+        "Chaosheng Dong",
+        "Xiaoyu Lu",
+        "Kaiyi Ji",
+        "Haiyang Zhang"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommendation predicts the next item by autoregressively generating its semantic identifier (SID), making SID construction critical to recommendation performance. Existing hierarchical SID methods commonly use residual quantization (RQ), where each level selects a codeword and directly subtracts it from the residual. This update ignores the projection magnitude along the selected codeword and can produce non-orthogonal, non-minimum-norm residuals, leading to redundant decomposition across levels. Therefore, we propose Scale-aware Residual Quantization (SRQ), which computes projection magnitudes and subtracts the selected codeword with its corresponding scale, yielding an orthogonal, minimum-norm residual. To use the continuous magnitudes for autoregressive generation, we discretize them into quantile-based magnitude tokens. Together with codeword tokens, they form Scale-aware Identifiers for Generative Recommendation (SIGER). Moreover, SIGER can be integrated into two-stage training, unified tokenizer-recommender training, and LLM-based post-training. Analysis shows that SIGER improves residual orthogonality and codebook utilization, reducing SID collision from $5.26\\%$ to $2.99\\%$ with codeword tokens alone and to $0.04\\%$ with $128$ magnitude bins. These identifier-level improvements translate into stronger recommendation performance: SIGER improves two-stage baselines by up to $9.6\\%$ Recall@5 and $9.9\\%$ NDCG@5, improves over unified baselines by up to $2.4\\%$ NDCG@5 on Beauty and $8.0\\%$ Recall@10 on Pet, and achieves the best performance on Office in the LLM-based setting. Further ablations on 2-level and code-only variants show that SIGER encodes semantic information more compactly and demonstrate the effectiveness of scale-aware decomposition.",
+      "published": "2026-12-22T02:32:47Z",
+      "updated": "2026-12-22T02:32:47Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.36146v1",
+      "absUrl": "https://arxiv.org/abs/2612.36146v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.36042v2",
+      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+      "authors": [
+        "Sheldon Yu",
+        "Junda Wu",
+        "Hanling Wang",
+        "Zhouhang Xie",
+        "Zhendong Chu",
+        "Zhenwei Tang",
+        "Sizhe Zhou",
+        "Qianqian Tong",
+        "Sungchul Kim",
+        "Julian McAuley",
+        "Jiawei Han",
+        "Tong Yu"
+      ],
+      "affiliations": [],
+      "abstract": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender systems, but in practical recommendation pipelines, the choice of decision interface and input context can affect both ranking reliability and inference efficiency. We diagnose three Large Decision Models as zero-shot recommenders in sequential, conversational, and generative recommendation, comparing three ways of asking them against trained recommenders, text retrievers, and LLM prompting. Diagnostic experiments then vary item popularity, candidate order, context, item titles, and stated dislikes. On all three dialogue datasets, all three models outperform baselines, and they are fast because they read answer probabilities instead of generating text. They also break in clear ways: they rely on titles they already know, listwise choice favors the first candidate, and stated dislikes are recognized but only partly obeyed. Large Decision Models can already recommend and we show where to trust them and where not to.",
+      "published": "2026-12-22T00:16:42Z",
+      "updated": "2026-12-23T05:43:38Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.36042v2",
+      "absUrl": "https://arxiv.org/abs/2612.36042v2",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.35385v1",
+      "title": "Exploiting Complementary Item Information for Generative Recommendation",
+      "authors": [
+        "Zhongjin Zhang",
+        "Cong Fu",
+        "Jiazhi Xia"
+      ],
+      "affiliations": [],
+      "abstract": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR$^2$, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through interleaved temporal-view interaction while retaining independent prediction spaces and incorporating dense refinement. Its reranker further exploits multi-view predictions by combining generation evidence with directly learned item-level relevance. In both generation and re-ranking, we observe that joint training may favor readily exploitable signals, limiting the utilization of other complementary pathways. To mitigate this issue, we introduce Learn-Before-Fuse (LBF), a training strategy that first establishes complementary predictive capabilities before introducing more readily exploitable signals for refinement. Extensive controlled experiments demonstrate the benefits of multi-view modeling, dense refinement, history-aware re-ranking, and LBF. Across ten public datasets, CVGR$^2$ improves mean Recall@10 by 23.06% over the strongest baseline.",
+      "published": "2026-12-21T18:12:31Z",
+      "updated": "2026-12-21T18:12:31Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.35385v1",
+      "absUrl": "https://arxiv.org/abs/2612.35385v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.34311v1",
+      "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+      "authors": [
+        "Ziyi Ni",
+        "Wangzi Yao",
+        "Zhiyu Pan",
+        "Zhiwei Fang",
+        "Changping Peng",
+        "Ching Law"
+      ],
+      "affiliations": [],
+      "abstract": "When a compact user memory discards useful history, improving the downstream recommendation policy cannot directly recover that evidence. We study whether memory facets, instructions about which historical distinctions to retain, are a useful target of recommendation learning. Which historical distinctions are worth preserving depends on the domain, even after matching profile token budget and the total size of banks of domain-specific facets. We introduce MemVista to learn memory facets automatically from recommendation errors. Facets configure evidence extraction and profile synthesis, while the recommendation prompt remains fixed and never receives them. Evaluation covers twelve domains and six backbones. With GLM, MemVista outperforms Facets from pooled errors by 4.4 percentage points and Shuffled facets with matched total storage by 5.8 points. Target-aware diagnosis improves over Adaptive facets w/o correctness by 10.7 percentage points and Adaptive facets w/o target by 9.0 points. Frozen facets also improve direct summarization and an existing hierarchical memory manager without further search. A blinded, length-controlled exchange with strong reference memories directly tests the value of the additional retained evidence. Together, these results establish the empirical value of supervised content selection beyond domain priors, memory architecture, and ranking-policy adaptation.",
+      "published": "2026-12-21T08:44:56Z",
+      "updated": "2026-12-21T08:44:56Z",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.34311v1",
+      "absUrl": "https://arxiv.org/abs/2612.34311v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.34227v1",
+      "title": "Preference Optimization for LLM-Native Music Recommendation",
+      "authors": [
+        "Yihan Wu",
+        "Longfei Yun",
+        "Zhuosheng Liu",
+        "Ziyun Xu",
+        "Fei Liu",
+        "Xuexin Ren",
+        "Yiting Kong",
+        "Mingze Gao",
+        "Guohao Xiao",
+        "Pengfei Wang",
+        "Xiangjun Fan",
+        "Wenjie Fu",
+        "Hong Yan",
+        "Haoran Liu",
+        "Junfeng Pan"
+      ],
+      "affiliations": [],
+      "abstract": "Recommending music for content creation is highly challenging due to extreme reward sparsity. To address this, we cast next-music recommendation as autoregressive generation over discrete Semantic IDs using a Llama-3.2-3B backbone, evaluating three post-training recipes from a shared SFT anchor: Direct Preference Optimization (DPO), Group Relative Policy Optimization (GRPO), and Self-Distillation Policy Optimization (SDPO). Testing on an industrial platform with hundreds of millions of users reveals that only DPO improves upon SFT at the decision-critical end, a result that holds under an alternate Semantic-ID codebook, and at roughly 7-16x lower computational training cost. Conversely, the on-policy options fail, and direct entropy and rollout-diversity measurements locate why: the low-entropy SFT anchor still samples distinct rollouts, but not rollouts a sparse reward can tell apart, so GRPO's group advantages vanish and SDPO's feedback-conditioned teacher never separates from its student. Interventions that manufacture sampling diversity without making it reward-bearing do not help and often collapse recall entirely. Ultimately, simple preference optimization stands as a much stronger default for sparse-reward generative recommendation than elaborate on-policy or distillation-based architectures.",
+      "published": "2026-12-21T07:52:39Z",
+      "updated": "2026-12-21T07:52:39Z",
+      "categories": [
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.34227v1",
+      "absUrl": "https://arxiv.org/abs/2612.34227v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.30575v1",
+      "title": "GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering",
+      "authors": [
+        "Zhongzheng Wang",
+        "Zhewei Li",
+        "Yuanhe Tian",
+        "Quanming Yao",
+        "Shuxin Zheng"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommendation aims to create and recommend novel items beyond fixed catalogs, addressing users' evolving or unrepresented preferences that existing catalogs cannot adequately capture. It is important to generate content aligned with users' historical preferences while reliably extrapolating beyond observed history. We formulate this task as collaborative preference-field completion in continuous item space, with user-based and item-based collaborative filtering providing two completion mechanisms. We instantiate this formulation in GReCF, our proposed reference-free generative recommender in the image modality. GReCF represents users with adaptive multi-interest themes, anchors each generation to one theme, and injects user and theme conditions into a pretrained diffusion model through residual preference attention. Shared training transfers evidence across users, while masked-interest training learns relations among co-occurring themes to support extrapolation beyond observed history. To support generative recommendation research, we construct CIGR, a synthetic dataset with one million positive interactions. We also introduce an extrapolation-focused evaluation protocol specifically for the generative recommendation task. Across three datasets, GReCF achieves competitive ranking, strong personalization, favorable image quality, high coverage, and reliable CF extrapolation with few unsupported generations. We further investigate the cold-start generation capability of GReCF and show that it preserves initial interests while enabling CF extrapolation.",
+      "published": "2026-12-18T11:54:03Z",
+      "updated": "2026-12-18T11:54:03Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.30575v1",
+      "absUrl": "https://arxiv.org/abs/2612.30575v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.29876v1",
+      "title": "Say What You Want, Skip What You Don't: Steering Generative Recommenders via Decoupled Reading and Descendant Look-Ahead",
+      "authors": [
+        "Kairan Zhang",
+        "Haoran Wang",
+        "Xiongfeng Shan",
+        "Hanchong Chen",
+        "Xing Tang",
+        "Xiuqiang He"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommenders decode items as semantic IDs (SIDs) from interaction history, yet users often express immediate preferences in natural language, including negations and mixed requests like \"something lighthearted, no politics.\" Fine-tuning the recommender on such requests causes request misreading: in diagnostic probes, polarity accuracy on held-out negation idioms falls from 67.6% to 40.0%, and single-polarity controllers cannot express mixed constraints. We propose ReqSteer, which keeps the recommender frozen and delegates parsing to a Compositional Request Reader scoring attributes and constraint count via textual entailment. Because SIDs form a finite catalog trie, Cumulative Descendant Look-Ahead aggregates over real descendant items so compliant candidates survive early beam pruning, while Co-Visitation History Support addresses user-agnostic tie-breaking. Under cross-annotation and dual-threshold evaluation on MIND, Beauty, and ML-25M, ReqSteer attains the highest positive satisfaction among frozen-backbone controllers in all three domains, outperforms a backbone-retrained controller sharing the same Reader on every ML-25M request metric and every Beauty ranking metric, improves joint satisfaction across all six MIND dual-condition groups, and transfers across five backbones and two domains without retraining.",
+      "published": "2026-12-18T01:59:34Z",
+      "updated": "2026-12-18T01:59:34Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.29876v1",
+      "absUrl": "https://arxiv.org/abs/2612.29876v1",
+      "industrySource": ""
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.29601v1",
+      "title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer",
+      "authors": [
+        "Yuxi Huang",
+        "Silin Zhou",
+        "Chenhao Wang",
+        "Rui Zhang",
+        "Shen Gao",
+        "Shuo Shang"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommendation (GR) has emerged as a promising paradigm for end-to-end item retrieval, directly generating semantic identifiers (SIDs) of target items from user interaction histories. Recent studies have highlighted the value of dense recommendation (DR) knowledge for improving performance in GR. However, existing approaches primarily exploit DR knowledge for SID learning or auxiliary dense retrieval, leaving its potential for training the generative model itself underexplored. We propose DEGET, a progressive Dense-to-Generative Transfer framework that integrates DR knowledge of dense matching into GR's native encoder-decoder architecture. DEGET first jointly optimizes the semantic projector and encoder through full-catalog dense matching, enabling them to capture user preference knowledge from DR. The learned projector is then used to quantize items into SIDs. With the entire encoder and dense item representations frozen, which preserve user preference knowledge learned from the full catalog, DEGET trains the decoder to express this dense knowledge through SID generation, thereby grounding the shared SID embeddings in DR knowledge. These SID embeddings are subsequently combined with the frozen item representations for SID-based history encoding, and joint encoder-decoder adaptation internalizes the transferred knowledge within GR. Extensive experiments on real-world datasets demonstrate substantial improvements over strong recommendation baselines. By preserving baseline SID tokenizers and applying DEGET's progressive transfer strategy, existing GR methods also achieve consistent performance gains. Our code is available at https://github.com/yxhuang-Jade/DEGET.",
+      "published": "2026-12-17T19:57:23Z",
+      "updated": "2026-12-17T19:57:23Z",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.29601v1",
+      "absUrl": "https://arxiv.org/abs/2612.29601v1",
+      "industrySource": ""
     },
     {
       "id": "http://arxiv.org/abs/2612.28748v1",
@@ -882,327 +1206,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.22838v1",
       "absUrl": "https://arxiv.org/abs/2611.22838v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.23339v2",
-      "title": "Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference",
-      "authors": [
-        "Shing Wai Pun",
-        "Kai Wu",
-        "Pengfei Xia",
-        "Hui Zang",
-        "Wei Guo",
-        "Yong Liu"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation (GR) inference differs substantially from conventional LLM serving, featuring long input sequences, wide beam search, and only a few fixed output tokens. Existing LLM serving engines such as vLLM process beams as batched independent sequences, causing redundant KV cache accesses over the shared prompt prefix. Furthermore, vLLM executes each beam search generation step as a separate engine invocation, incurring host-side beam processing overhead between decoding steps and substantial runtime KV block management in PagedAttention. Using Tree Attention, we concatenate beams along the sequence dimension to eliminate redundant KV accesses, and further optimize execution through pre-generated partial-attention masks, static KV cache allocation, loop-unrolled generation dispatch, TorchAir graph compilation, automatic operator fusion, and vocabulary-constrained decoding. Without the use of custom kernels, our approach reduces end-to-end latency by up to 25x over vLLM on Ascend NPUs, and achieves generation latency comparable to a SOTA solution using custom kernels, showing that the generation pipeline should be optimized holistically before resorting to custom kernel development.",
-      "published": "2026-11-17T07:14:52Z",
-      "updated": "2026-12-08T03:33:35Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.23339v2",
-      "absUrl": "https://arxiv.org/abs/2611.23339v2",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.22274v1",
-      "title": "GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation",
-      "authors": [
-        "Shiyi Yang",
-        "Xinshu Li",
-        "Chen Wang",
-        "Xiwei Xu",
-        "Liming Zhu",
-        "Lina Yao"
-      ],
-      "affiliations": [],
-      "abstract": "In traditional recommender systems (RSs), textual information typically serves as auxiliary signals for representation learning. In contrast, in LLM-based RSs, textual information becomes the primary medium for recommendation generation through semantic understanding and reasoning. This shift fundamentally changes the attack surface, making promotion-driven manipulations more feasible, effective, and harder to detect. However, effectively detecting such attacks remains largely unexplored. To fill this gap, we present the first systematic study on detecting promotion-driven attacks against LLM-based RSs, aiming to safeguard next-generation recommendation platforms. Specifically, we propose GuardAgent, a novel LLM-powered agentic detection framework that operates through a loop of Perception, Action, Reflection and Memory. In contrast to conventional LLM-based detectors that function in a static, one-off, and opaque fashion, GuardAgent continually learns and self-evolves to adapt to unseen threat patterns while generating explainable reasoning traces and outcomes. Extensive experiments on real-world datasets demonstrate that GuardAgent achieves state-of-the-art generalization performance, laying the foundation for robust and trustworthy recommendation in practical settings.",
-      "published": "2026-11-17T06:20:53Z",
-      "updated": "2026-11-17T06:20:53Z",
-      "categories": [
-        "cs.IR",
-        "cs.CR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.22274v1",
-      "absUrl": "https://arxiv.org/abs/2611.22274v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.21920v1",
-      "title": "KVUse: Reusable-KV User Memory for Efficient LLM Recommenders",
-      "authors": [
-        "Xin Guo",
-        "Qiang Zhang",
-        "Xiang Zhou",
-        "Arushi Rai",
-        "Siyu Lin",
-        "Yifan Wu",
-        "Xiang Shen",
-        "Lei Huang",
-        "Qunshu Zhang",
-        "Xiangjun Fan",
-        "Lizhu Zhang"
-      ],
-      "affiliations": [],
-      "abstract": "Memory-augmented recommenders built on large language models (LLMs) maintain a natural-language profile of each user. These profiles are updated by a user profile update path that revises the profile as new interactions arrive and are consumed by downstream task paths like ranking. Because these user profiles are stored as text in the user memory, every ranking LLM call that consumes them must splice them in the prompt and calculate the KV cache of them during the prefill phase. Given these ranking LLM calls are prefill heavy (long prompt but short decoded output) and repeatedly called, these repeated prefill of user profile text dominates the serving. Prefix caching cannot remove it, because these user profiles are preceded by different text in different calls. We present KVUse, which stores the user profiles as reusable key-value (KV) caches instead of text. KVUse trains lightweight LoRA writers by self-distillation, so that the user profile update call produces the reusable KV of the user profile while decoding it, and the LLM can read these reusable KV at new positions and behind new context without recomputation. KVUse also has a customized KV scheduler that uploads the stored reusable KV of the next batch while the current batch is computed, hiding the KV transfer from host memory behind GPU computation. On four InstructRec datasets with Llama-3.1-8B-Instruct, KVUse shows no statistically significant difference in ranking quality from full prefill over continuous memory update rounds. Under saturated load, KVUse raises the throughput of the downstream scoring path by 4.0x-4.5x and of the profile update path by 1.4x-1.9x.",
-      "published": "2026-11-16T21:32:01Z",
-      "updated": "2026-11-16T21:32:01Z",
-      "categories": [
-        "cs.LG"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.21920v1",
-      "absUrl": "https://arxiv.org/abs/2611.21920v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.21441v1",
-      "title": "Learning to Reason with Predictive Gains for Generative Recommendation",
-      "authors": [
-        "Zhuoyang Li",
-        "Teng Shi",
-        "Jiakai Tang",
-        "Weijie Yu",
-        "Guofu Xie",
-        "Xiao Zhang",
-        "Lei Kou",
-        "Yang Yu",
-        "Lei Shen",
-        "Xin Chen",
-        "Bing Wang",
-        "Xiaoyi Zeng",
-        "Jun Xu"
-      ],
-      "affiliations": [],
-      "abstract": "Reasoning-enhanced generative recommendation (GR) has attracted increasing attention for leveraging the reasoning capabilities of large language models (LLMs) to improve next-item prediction. However, existing methods primarily optimize reasoning through Group Relative Policy Optimization (GRPO) with rule-based rewards determined by final recommendation performance, which faces two key limitations: (i) unmeasured predictive contributions within reasoning, where the predictive contributions of individual reasoning steps are not directly reflected in optimization signals, and (ii) weakly discriminative learning signals within groups, where different reasoning trajectories within the group often receive indistinguishable rewards, limiting effective policy optimization. In this paper, we propose GainReason, a simple yet effective training framework that optimizes reasoning through Predictive Gain (PG). Specifically, PG measures changes in target Semantic ID (SID) log-likelihood induced by individual reasoning sentences, providing contribution-aware and discriminative rewards. We further theoretically establish the alignment between expected PG and the recommendation ranking objective. Building on this signal, we develop PG-based Reasoning Optimization (PGRO) to optimize reasoning generation with sentence-level rewards, supported by a custom causal attention mechanism for efficient PG computation. Additionally, an auxiliary PG-based Reasoning Utilization (PGRU) task adaptively strengthens reasoning-conditioned prediction to complement PGRO. Extensive experiments on three public benchmarks demonstrate that GainReason consistently outperforms competitive baselines and achieves substantial performance gains from reasoning.",
-      "published": "2026-11-16T17:28:45Z",
-      "updated": "2026-11-16T17:28:45Z",
-      "categories": [
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.21441v1",
-      "absUrl": "https://arxiv.org/abs/2611.21441v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.21379v1",
-      "title": "What's the Difference? Voice Design and Confirmation Bias in AI-Assisted Self-Diagnosis: Anthropomorphic vs. Machine-Like Voice Output",
-      "authors": [
-        "Niklas Roethlingshoefer",
-        "Emma Winkler",
-        "Melanie Loeffler",
-        "Emely Rosbach"
-      ],
-      "affiliations": [],
-      "abstract": "As symptom checkers based on artificial intelligence (AI) are becoming common entry points for health information, their influence on lay users' diagnostic decisions raises questions about trust and bias. Of particular concern is confirmation bias, the tendency to favour information that supports one's existing belief while discounting information that contradicts it. One of the central design choices for such systems is the style of voice: whether they should present themselves with a human-like (anthropomorphic) or a clearly machine-like (xenomorphic) voice. This study investigates whether the voice design of an AI symptom checker modulates confirmation bias in self-diagnosis. In a within-subjects online experiment (N = 81 participants, 648 trials), participants selected a diagnosis and rated their confidence, then heard an AI-generated recommendation that either confirmed or contradicted their initial choice, delivered by an anthropomorphic or a machine-like voice, before deciding again. We observed a strong, direction-dependent influence of the AI: participants revised their diagnosis in 45.7% of trials when the AI contradicted them versus 1.2% when it confirmed them (generalised linear mixed model, GLMM, p < .001); confidence rose under confirmation but barely moved under contradiction (robust linear mixed model, p < .001); and decisions took longer after contradiction (Gamma GLMM, p < .001). This effect did not differ between the two voices (no voice or interaction term was significant, smallest p = .282), even though a manipulation check confirmed the voices were perceived as markedly different. The findings suggest that the direction of an AI recommendation, rather than the anthropomorphism of its voice, drives confirmation-related bias in AI-assisted self-diagnosis.",
-      "published": "2026-11-16T16:40:38Z",
-      "updated": "2026-11-16T16:40:38Z",
-      "categories": [
-        "cs.HC"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.21379v1",
-      "absUrl": "https://arxiv.org/abs/2611.21379v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.19742v1",
-      "title": "Exploration of Reinforcement Learning in Generative Recommendation Models",
-      "authors": [
-        "Pengfei Zheng",
-        "Wuchao Li",
-        "Shiyao Wang",
-        "Honghui Bao",
-        "Hongyi Xie",
-        "Jiaxin Deng",
-        "Xingmei Wang",
-        "Jinghao Zhang",
-        "Yufei Ye",
-        "Ruiming Tang",
-        "Guorui Zhou",
-        "Han Li",
-        "Kun Gai",
-        "Defu Lian"
-      ],
-      "affiliations": [],
-      "abstract": "Traditional cascaded recommender systems balance accuracy and efficiency over large item spaces, but misaligned stage-wise objectives hinder end-to-end optimization. Generative recommendation unifies these stages in an autoregressive framework, providing a natural interface for reinforcement learning (RL) to optimize the entire generation process. However, directly applying RL often leads to unstable optimization and degraded recommendation quality. We revisit Group Relative Policy Optimization (GRPO) and other ratio-based objectives through a unified logit-gradient view. We identify three issues: (i) clipped surrogates create dead-gradient regions, under-utilizing samples; (ii) negative-advantage updates can become effectively unbounded as importance ratios grow, allowing a small subset of negatives to dominate optimization; and (iii) ratio-based control lacks sensitivity to absolute policy confidence, so updates on high-confidence cases may fail to vanish. Motivated by this diagnosis, we propose \\emph{Gradient-Bounded Policy Optimization} (GBPO), a simple objective with stop-gradient normalization that is simultaneously (a) fully gradient-active, (b) sign-symmetrically bounded for both positive and negative updates, and (c) explicitly confidence-weighted under current policy probabilities. This ensures that updates gracefully vanish for $π\\!\\to\\!1$ positives and $π\\!\\to\\!0$ negatives. Across the evaluated settings, GBPO achieves competitive recommendation performance with more stable training than competing RL methods.",
-      "published": "2026-11-15T03:01:14Z",
-      "updated": "2026-11-15T03:01:14Z",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.19742v1",
-      "absUrl": "https://arxiv.org/abs/2611.19742v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.19320v2",
-      "title": "Keep it Simple! A Multiple-Choice Task can Benefit Generative Recommendation",
-      "authors": [
-        "Wei-Hsiang Huang",
-        "Jyun-Yu Jiang",
-        "Pu-Jen Cheng"
-      ],
-      "affiliations": [],
-      "abstract": "Sequential recommendation has recently witnessed growing interest in generative retrieval. One of the most popular approaches is to autoregressively generate the semantic identifiers (SIDs) of items as recommendations. Existing efforts mainly rely on semantic alignment, sophisticated architectural designs, and extensive hyperparameter tuning. However, the conventional learning framework for generative models could have foundational limitations. Specifically, most generative models directly predict target items without explicitly learning negative compositions and relative ranking signals. This is not well aligned with the philosophy of Bayesian personalized ranking (BPR), which emphasizes the importance of relative rankings between positive and negative samples. In this paper, we show that adding a simple multiple-choice auxiliary task into the learning objective can effectively address this issue. With minimal adaptation, we introduce Task Identifiers and Candidate Constructions to synthesize training data for the multiple-choice auxiliary task. In addition, we provide theoretical analysis of the fundamental benefits of the multiple-choice auxiliary task from the perspectives of information theory and compositional generalization. Extensive experiments on four publicly available benchmark datasets show that our approach can improve TIGER, a conventional generative recommendation model, by 4.9% to 79% in NDCG@10.",
-      "published": "2026-11-14T10:32:37Z",
-      "updated": "2026-11-19T14:44:22Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.19320v2",
-      "absUrl": "https://arxiv.org/abs/2611.19320v2",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.19077v1",
-      "title": "HorizANN: Elastically Scaling Vector Search with Ghost Edges",
-      "authors": [
-        "Talika Gupta",
-        "Yunqi Li",
-        "Aditya Kunte",
-        "Claire Lin",
-        "Supawit Chockchowwat",
-        "Daniel Waddington",
-        "Hubertus Franke",
-        "Yongjoo Park"
-      ],
-      "affiliations": [],
-      "abstract": "Approximate nearest neighbor search (ANNS) is fundamental to modern data-intensive AI applications such as retrieval-augmented generation, recommendation systems, and semantic search. Among existing indexing methods, graph-based indexes emerge as the state of the art due to their superior recall-throughput tradeoffs. Scaling these indexes to multiple machines requires partitioning the data and building indexes on each. However, when new machines are added or removed, the data must be repartitioned and the indexes reconstructed from scratch, making horizontal scaling costly at billion scale. In this work, we present HorizANN, a distributed graph-based ANNS system that scales horizontally without requiring full index reconstruction. To achieve this, we introduce ghost edges, a mechanism for preserving cross-partition connectivity as partition boundaries change during repartitioning. By reusing the structural information that would otherwise be discarded during repartitioning, HorizANN avoids costly full index reconstruction. As the index grows from 100M vectors on one worker to 1B vectors on ten workers, HorizANN inserts each 100M vectors within 2.5 hours and sustains 3.4--3.5K queries per second at 0.998 Recall@10.",
-      "published": "2026-11-14T01:26:32Z",
-      "updated": "2026-11-14T01:26:32Z",
-      "categories": [
-        "cs.DB"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.19077v1",
-      "absUrl": "https://arxiv.org/abs/2611.19077v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.18484v1",
-      "title": "From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration",
-      "authors": [
-        "Ivana Ragusa",
-        "Lorenzo Guiducci",
-        "Filippo Cavallo"
-      ],
-      "affiliations": [],
-      "abstract": "AI-enabled remote patient monitoring is evolving beyond passive data collection toward agentic AI systems that interpret patient states, coordinate care, and initiate action across domestic and clinical settings. This structured scoping review finds that mature agentic care has not yet emerged: Most systems remain human led, while stronger decision-action coupling and embodied AI remain largely confined to prototypes and pilots. Healthcare robotics makes the transition from monitoring to action especially visible by translating AI-generated recommendations and decisions into speech, movement, prompting, physical assistance, escalation, and care coordination, making embodiment, clinical integration, human oversight, and governance fundamental design requirements. Further progress requires safe and interoperable care architectures in which intelligent components operate through clinically validated and accountable workflows. We propose agentic robotics as a future direction for supervised systems embedded in the care ecosystem, connecting AI agents and robots with clinicians, caregivers, and patients through auditable workflows that can be interrupted and remain subject to human oversight and explicit AI governance.",
-      "published": "2026-11-13T17:59:40Z",
-      "updated": "2026-11-13T17:59:40Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.MA",
-        "cs.SE",
-        "eess.SY"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.18484v1",
-      "absUrl": "https://arxiv.org/abs/2611.18484v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.17921v1",
-      "title": "RecMem: Recurrent Memory Compression for Long-Sequence Generative Recommendation",
-      "authors": [
-        "Haoyi Hu",
-        "Gaoyang Guo",
-        "Yunjia Xi",
-        "Wen Chen",
-        "Weiwen Liu",
-        "Jian Wu",
-        "Yuning Jiang",
-        "Weinan Zhang"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation benefits from long interaction histories, but the cost of processing them directly grows with history length. We propose RecMem, a recurrent memory compression framework guided by three desiderata: space invariance, semantic fidelity, and lifelong evolvability. RecMem compresses historical segments into a fixed set of memory slots using a bifurcated encoder-decoder with shared lower layers and slot-wise forget-gated updates. Recommendation supervision trains the memory to preserve predictive information, while stream-consistency training aligns predictions from sequential and packed processing. By construction, the memory state and decoder context are independent of history length; under contraction and approximate semigroup consistency, we further derive a horizon-independent bound on the state discrepancy between these two processing orders. On MerRec, RecMem uses 16 memory slots and a 216-token decoder context, compared with 1,200 tokens for HSTU-1200, while retaining 87.9% of HSTU-1200's Recall@10 and 97.0% of its Recall@200. It outperforms PHSTU and the evaluated recent-only and retrieval baselines, and analyses of distant history show that archived interactions contribute predictive signal.",
-      "published": "2026-11-13T08:59:44Z",
-      "updated": "2026-11-13T08:59:44Z",
-      "categories": [
-        "cs.AI",
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.17921v1",
-      "absUrl": "https://arxiv.org/abs/2611.17921v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.16404v1",
-      "title": "ReSID: Rethinking Long-Tail Retrieval in Generative Recommendation through Item Reachability",
-      "authors": [
-        "Muyu Zou",
-        "Shunye Tang",
-        "Yi Xu",
-        "Haibo Xing",
-        "Yandong Wang",
-        "Lingyu Mu",
-        "Jinxin Hu"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation (GR) represents items with discrete Semantic IDs (SIDs) and casts retrieval as sequence generation. Under skewed interaction distributions and tight serving budgets, GR struggles to retrieve long-tail items. In this work, we are the first to study long-tail reachability across the complete pipeline of SID construction, decoding, and matching. We find that under equal code lengths, parallel SID construction consistently outperforms sequential SIDs on tail items. Moreover, even when full generation fails, decoded sequences carry locally consistent information that retrieves relevant tail items via partial matching. Yet this recovery is bounded by upstream search, failing once beam search prunes all prefixes completable within a fixed mismatch tolerance. Motivated by these findings, we propose ReSID to jointly preserve and recover tail candidates. Built on long parallel SIDs, ReSID pairs popularity-debiased and user-semantic-aware beam search to keep promising paths alive with partial SID matching to recover items from surviving tokens. ReSID achieves state-of-the-art long-tail retrieval while maintaining competitive overall accuracy, with lower latency and higher throughput under narrow beams. ReSID is deployed in our production system, serving main user traffic with substantial business gains. We release our complete code and model checkpoints to support full reproducibility and real-world deployment at https://github.com/Gabriel-reina/ReSID.",
-      "published": "2026-11-12T07:12:15Z",
-      "updated": "2026-11-12T07:12:15Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.16404v1",
-      "absUrl": "https://arxiv.org/abs/2611.16404v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.16395v1",
-      "title": "TriGen: A Generative Paradigm for Trigger-Induced Recommendation",
-      "authors": [
-        "Muyu Zou",
-        "Haibo Xing",
-        "Shunye Tang",
-        "Liyan Tie",
-        "Lingyu Mu",
-        "Yandong Wang",
-        "Jinxin Hu"
-      ],
-      "affiliations": [],
-      "abstract": "Generative recommendation typically operates under the User-Induced Recommendation (UIR) setting, predicting target items by autoregressively generating semantic IDs as a passive continuation of long-term user history. However, this paradigm overlooks Trigger-Induced Recommendation (TIR), an essential industrial scenario where a user click triggers an immediate follow-up feed. In TIR, recommendations must dynamically align with the instant trigger intent without compromising historical preference continuity. Traditional TIR methods rely on discriminative scoring and cannot guide token-level generation, while existing generative models lack mechanisms to reconcile this structural tension. To address this challenge, we propose TriGen, establishing a tailored generative paradigm for trigger-induced recommendation. TriGen introduces calibrated tail injection to re-encode local history, adaptively arbitrates between persistent tastes and immediate impulses via dynamic gating, and applies position-specific transformations to sustain level-aware trigger guidance across decoding steps. Extensive offline evaluations confirm consistent gains over competitive baselines. Furthermore, online A/B tests across six country markets demonstrate significant revenue and GMV improvements, leading to the full production deployment of TriGen.",
-      "published": "2026-11-12T07:07:10Z",
-      "updated": "2026-11-12T07:07:10Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.16395v1",
-      "absUrl": "https://arxiv.org/abs/2611.16395v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.16159v1",
-      "title": "From Tokens to Behaviors: Rethinking Generative Recommendation for User Trajectory Prediction",
-      "authors": [
-        "Jiaqi Wang",
-        "Hanchen Yang",
-        "Hengyu Zhang",
-        "Hongxu Ma",
-        "Wenqi Rao",
-        "Hongyang Wang",
-        "Zhongbo Sun",
-        "Renliang Qian",
-        "Weixin Chen",
-        "Wengen Li",
-        "Jihong Guan",
-        "Shuigeng Zhou",
-        "Qingpeng Cai",
-        "Peng Jiang",
-        "Hong Cheng"
-      ],
-      "affiliations": [],
-      "abstract": "User behavior trajectory prediction (UBTP) aims to capture how a user's needs evolve over time by predicting the sequence of future interactions from that user's interaction history. Recent generative recommendation (GR) methods address this task through autoregressive generation of semantic IDs (SIDs). However, serial SID decoding couples token generation with behavior state transitions and requires multiple dependent steps per interaction. Discrete item feedback overlooks predictive uncertainty, and teacher-forced training leaves a training-inference gap in trajectory generation. To address these limitations, we propose TraGR, a behavior-aware generative recommendation framework that aligns generation, feedback, and learning with successive user behaviors. Its behavior-level architecture predicts SID tokens in parallel within each interaction and models behavioral transitions through recurrent state updates, with joint SID and item-level supervision. Probability feedback combines the selected behavior with a probability-weighted summary of alternatives to guide subsequent predictions. Relation-aware trajectory learning incorporates collaborative transition signals and later credit assignment into training on model-generated trajectories. Experiments on four public datasets demonstrate that TraGR consistently outperforms state-of-the-art baselines across different prediction horizons. Code: https://github.com/CalmaQi/GR4UBT.",
-      "published": "2026-11-12T01:42:27Z",
-      "updated": "2026-11-12T01:42:27Z",
-      "categories": [
-        "cs.IR"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.16159v1",
-      "absUrl": "https://arxiv.org/abs/2611.16159v1",
       "industrySource": ""
     }
   ]
