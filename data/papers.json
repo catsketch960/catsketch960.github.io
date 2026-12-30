@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-28T07:54:40Z",
-  "totalResults": 913,
+  "lastUpdated": "2026-12-30T07:46:35Z",
+  "totalResults": 915,
   "papers": [
+    {
+      "id": "http://arxiv.org/abs/2612.42339v1",
+      "title": "DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation",
+      "authors": [
+        "Rishabh Misra"
+      ],
+      "affiliations": [],
+      "abstract": "Generative recommenders replace flat million-scale item embedding tables with compact $L$-token Semantic IDs (SIDs) from residual quantization of pretrained content embeddings. Existing offline evaluations share a structural flaw: the SID tokenizer is fit on the full multi-year item catalog before leave-last-one-out splitting, leaking future item distributions and hiding longitudinal codebook drift. We introduce DriftSID-Bench, an open-source, strictly causal 12-window benchmark of 396,166 chronological interactions across 22,993 users and 12,259 items in three permissively licensed domains (fashion, media, knowledge), where 57.3% of items arrive after the $T_4$ tokenizer freeze, yielding 83,304 Day-0 cold-start events. Evaluating four tokenizers and six sequential recommenders across three seeds yields four findings. First, scale-aware orthogonal projection (SRQ-VAE) reduces inter-level residual coupling $|\\cos(e_l, r_{l+1})|$ by $1.9\\times$ to $6.7\\times$ vs. Euclidean RQ-VAE and achieves the lowest out-of-distribution collision rate in all domains. Second, continuous dense retrieval (Dense-SASRec) beats discrete SID models on zero-shot Day-0 cold recall by $1.9\\times$ to $6.7\\times$ as leaf collisions bury cold items behind warm incumbents, whereas discrete prefix-decoded SIDs sharpen Head-Repeat memorization by up to $2.1\\times$ in compact parameter footprints. Third, parallel Multi-Token Prediction with joint listwise ranking loss (MTP-Rank) cuts single-query GPU P99 decode latency by $1.3\\times$ to $2.3\\times$ over 3-step Trie Beam Search while leading discrete SID models on Day-0 cold recall. Fourth, refitting a codebook at $T_8$ mutates over 99% of historical tuples and collapses frozen-recommender accuracy by 34% to 92%, whereas retraining recommender weights over a frozen SRQ-VAE codebook recovers up to 97% of a full joint re-index.",
+      "published": "2026-12-25T19:00:54Z",
+      "updated": "2026-12-25T19:00:54Z",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.42339v1",
+      "absUrl": "https://arxiv.org/abs/2612.42339v1",
+      "industrySource": "Meta"
+    },
     {
       "id": "http://arxiv.org/abs/2612.35210v1",
       "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation",
@@ -28,7 +46,7 @@
       "industrySource": "Kuaishou"
     },
     {
-      "id": "http://arxiv.org/abs/2612.34367v1",
+      "id": "http://arxiv.org/abs/2612.34367v2",
       "title": "DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation",
       "authors": [
         "Yuqi Lu",
@@ -41,14 +59,14 @@
       "affiliations": [],
       "abstract": "Generative recommendation with explicit reasoning typically relies on sequence-level reinforcement learning, where a single outcome-level advantage is broadcast to all tokens in a rollout. However, for hierarchical Semantic IDs (SIDs), such coarse-grained supervision can induce conflicting credit signals: incorrect suffix decisions may be reinforced by positive advantages, while correct prefix decisions may be suppressed by negative ones. To address this issue, we propose \\textbf{DG-HCA}, a Dual-Granularity Hierarchical Credit Assignment framework for reasoning-based generative recommendation. DG-HCA grounds policy optimization in retrieval feedback from Constrained Beam Search and decomposes credit at two complementary granularities. At the reasoning-trajectory level, Ranking-Driven Reasoning Credit evaluates trajectories according to their retrieval quality. At the SID-action level, Target-Path SID Credit performs relative credit assignment over hierarchical decisions along the ground-truth path, while Target-Path Recovery provides additional supervision when Beam Search deviates from the target SID. Extensive experiments on three public Amazon datasets demonstrate that DG-HCA achieves competitive recommendation performance and obtains the best NDCG@10 on all three datasets. Ablation studies further verify the effectiveness of SID-level credit assignment and Target-Path Recovery. These results highlight the importance of aligning reinforcement-learning credit with the structured generation process in reasoning-based generative recommendation.",
       "published": "2026-12-21T09:24:04Z",
-      "updated": "2026-12-21T09:24:04Z",
+      "updated": "2026-12-29T08:57:38Z",
       "categories": [
         "cs.IR",
         "cs.AI",
         "cs.CL"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2612.34367v1",
-      "absUrl": "https://arxiv.org/abs/2612.34367v1",
+      "pdfUrl": "https://arxiv.org/pdf/2612.34367v2",
+      "absUrl": "https://arxiv.org/abs/2612.34367v2",
       "industrySource": "Amazon"
     },
     {
@@ -274,6 +292,27 @@
       "industrySource": "Microsoft"
     },
     {
+      "id": "http://arxiv.org/abs/2612.44000v1",
+      "title": "Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation",
+      "authors": [
+        "Jie Li",
+        "Dudu Luo",
+        "Jiayang Niu",
+        "Ke Deng",
+        "Yongli Ren"
+      ],
+      "affiliations": [],
+      "abstract": "A generative recommender writes the semantic ID of the next item digit by digit with beam search. In production, items sell out, close or leave the catalog at any moment, and the list must not contain them. Deployed systems block the branches that hold no available item, but a surviving branch keeps the probability of its unavailable items, so the beam is spent on the wrong branches and good items are lost. We first show that a simple table repairs most of this loss without any training. It stores how often each item was purchased, and during the search the score of a branch is multiplied by the share of its best available item. With 90% of the items unavailable, the table raises the Recall@10 of six generative recommenders by 10-23% on average and brings TIGER to 98% of what a near-exhaustive search reaches. One table serves all users, however, and in existing codebooks the items of a group are wanted by different users, so the model still has to write every digit. We therefore propose BADGER, which builds a codebook for the table: items share a group only when the same users want them. A second head on the frozen encoder of the deployed model writes the first two digits of the new IDs, and the last digit is read from the table. Any filter is applied without retraining, and unfiltered traffic is still served by the original head. On three catalogs with more than 100k items and these six backbones, BADGER has a higher Recall@10 than blocking in all 90 settings (79 significant), by 8-21% on average without a filter and by 17-33% when 90% of the items are unavailable. It needs 21 decoder positions instead of 41 to 101, and it remains better in 86 settings when blocking gets a beam 2.5 times as wide. On a seventh backbone, whose two decoders lose almost nothing under blocking, the method does not help.",
+      "published": "2026-12-27T22:34:10Z",
+      "updated": "2026-12-27T22:34:10Z",
+      "categories": [
+        "cs.IR"
+      ],
+      "pdfUrl": "https://arxiv.org/pdf/2612.44000v1",
+      "absUrl": "https://arxiv.org/abs/2612.44000v1",
+      "industrySource": ""
+    },
+    {
       "id": "http://arxiv.org/abs/2612.41137v1",
       "title": "Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation",
       "authors": [
@@ -412,7 +451,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2612.36042v2",
+      "id": "http://arxiv.org/abs/2612.36042v3",
       "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
       "authors": [
         "Sheldon Yu",
@@ -431,12 +470,12 @@
       "affiliations": [],
       "abstract": "Large Decision Models such as Jev have drawn wide attention for making choices: given a situation and a question, they return a probability for every allowed answer. This makes them natural rankers for recommender systems, but in practical recommendation pipelines, the choice of decision interface and input context can affect both ranking reliability and inference efficiency. We diagnose three Large Decision Models as zero-shot recommenders in sequential, conversational, and generative recommendation, comparing three ways of asking them against trained recommenders, text retrievers, and LLM prompting. Diagnostic experiments then vary item popularity, candidate order, context, item titles, and stated dislikes. On all three dialogue datasets, all three models outperform baselines, and they are fast because they read answer probabilities instead of generating text. They also break in clear ways: they rely on titles they already know, listwise choice favors the first candidate, and stated dislikes are recognized but only partly obeyed. Large Decision Models can already recommend and we show where to trust them and where not to.",
       "published": "2026-12-22T00:16:42Z",
-      "updated": "2026-12-23T05:43:38Z",
+      "updated": "2026-12-28T18:26:14Z",
       "categories": [
         "cs.AI"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2612.36042v2",
-      "absUrl": "https://arxiv.org/abs/2612.36042v2",
+      "pdfUrl": "https://arxiv.org/pdf/2612.36042v3",
+      "absUrl": "https://arxiv.org/abs/2612.36042v3",
       "industrySource": ""
     },
     {
@@ -603,7 +642,7 @@
       "industrySource": ""
     },
     {
-      "id": "http://arxiv.org/abs/2612.21865v2",
+      "id": "http://arxiv.org/abs/2612.21865v3",
       "title": "TMGRec: Unifying Transition Pattern Memorization and Generalization in Generative Recommendation",
       "authors": [
         "Yuhao Ke",
@@ -618,14 +657,14 @@
         "Qianli Ma"
       ],
       "affiliations": [],
-      "abstract": "Memorizing seen transitions facilitates accurate recommendation and business conversion, while generalization to unseen transitions is crucial to overall performance as they account for the majority of recommendations. However, autoregressive generative recommendation (AGR) models based on semantic IDs (SIDs) suffer from insufficient transition pattern (TP) memorization due to weaker item discrimination, while the prevalence and generally poor prediction performance of unseen transitions call for stronger generalization. To this end, we propose TMGRec, comprising a base model TMGRec-B and a lightweight, plug-and-play collaborative retrieval-augmented recommendation module CRAR. In TMGRec-B, we encode user histories with textual soft tokens and bidirectional attention, then condense them into a global semantic interest via query-based aggregation and semantic contrastive learning for TP generalization. Guided by this interest, the decoder uses causal attention with recent item SIDs as its conditional prefix to focus on modeling local collaborative transitions for TP memorization. Furthermore, to explicitly leverage collaborative knowledge, CRAR organizes each training sample's semantic interest, target item, and model predictions into a collaborative memory bank. It performs local and global retrieval, expands the candidate space, and adaptively integrates collaborative preferences based on relevance, reliability, and prediction confidence to refine predictions. Through unified modeling of TP memorization and generalization, TMGRec outperforms 26 baselines across 4 datasets, achieving a 26.4% relative gain in N@10 over the strongest baseline.",
+      "abstract": "Memorizing seen transitions facilitates accurate recommendation and business conversion, while generalization to unseen transitions is crucial to overall performance as they account for the majority of recommendations. However, autoregressive generative recommendation (AGR) models based on semantic IDs (SIDs) suffer from insufficient transition pattern (TP) memorization due to weaker item discrimination, while the prevalence and generally poor prediction performance of unseen transitions call for stronger generalization. To this end, we propose TMGRec, comprising a base model TMGRec-B and a lightweight, plug-and-play collaborative retrieval-augmented recommendation module CRAR. In TMGRec-B, we encode user histories with textual soft tokens and bidirectional attention, then condense them into a global semantic interest via dynamic single-query aggregation and semantic contrastive learning for TP generalization. Guided by this interest, the decoder uses causal attention with recent item SIDs as its conditional prefix to focus on modeling local collaborative transitions for TP memorization. Furthermore, to explicitly leverage collaborative knowledge, CRAR organizes each training sample's semantic interest, target item, and model predictions into a collaborative memory bank. It performs local and global retrieval, expands the candidate space, and adaptively integrates collaborative preferences based on relevance, reliability, and prediction confidence to refine predictions. Through unified modeling of TP memorization and generalization, TMGRec outperforms 26 baselines across 4 datasets, achieving a 26.4% relative gain in N@10 over the strongest baseline.",
       "published": "2026-12-14T09:56:54Z",
-      "updated": "2026-12-24T08:53:20Z",
+      "updated": "2026-12-26T16:34:20Z",
       "categories": [
         "cs.IR"
       ],
-      "pdfUrl": "https://arxiv.org/pdf/2612.21865v2",
-      "absUrl": "https://arxiv.org/abs/2612.21865v2",
+      "pdfUrl": "https://arxiv.org/pdf/2612.21865v3",
+      "absUrl": "https://arxiv.org/abs/2612.21865v3",
       "industrySource": ""
     },
     {
@@ -1172,42 +1211,6 @@
       ],
       "pdfUrl": "https://arxiv.org/pdf/2611.29230v1",
       "absUrl": "https://arxiv.org/abs/2611.29230v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.25606v1",
-      "title": "Generative News Recommendation Reproduces Popularity: A Memorization-Based Analysis",
-      "authors": [
-        "Shotaro Ishihara"
-      ],
-      "affiliations": [],
-      "abstract": "Text-based generative recommenders can go beyond ranking existing items by directly generating item titles or other textual representations. In the news domain, this raises a societal concern that models may repeatedly surface already popular articles and thereby narrow the diversity of information to which users are exposed. We investigate training-data memorization as one mechanism behind this concentration. Using approximately 20 million browsing sessions from a Japanese news service, we continually trained an instruction-tuned Llama 3 8B model to generate the next article title in a session. The generated-title distribution was more concentrated and less diverse than the distribution of titles observed in the browsing logs. Frequently repeated target titles exhibited greater verbatim and approximate memorization, and more strongly memorized titles were generated in response to a wider range of prompts. These findings support a pathway in which popularity in behavioral logs becomes repeated training text, is preferentially memorized, and is subsequently reproduced by a generative recommender. An exploratory target-level deduplication condition reduced both memorization and output concentration, while substantially reducing the training-set size and recommendation accuracy. Our results suggest that popularity bias in generative recommendation may arise not only from user preferences or ranking objectives, but also from the model's tendency to reproduce frequently encountered strings, with important implications for information diversity on news platforms.",
-      "published": "2026-11-19T06:54:22Z",
-      "updated": "2026-11-19T06:54:22Z",
-      "categories": [
-        "cs.IR",
-        "cs.CL"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.25606v1",
-      "absUrl": "https://arxiv.org/abs/2611.25606v1",
-      "industrySource": ""
-    },
-    {
-      "id": "http://arxiv.org/abs/2611.24684v2",
-      "title": "Hi Gemini, Who Should I Vote For? The Benefits (and Problems) of Using LLMs As Voting Advice Applications",
-      "authors": [
-        "William John Atkinson",
-        "Paul Saproza"
-      ],
-      "affiliations": [],
-      "abstract": "Large language models (LLMs) can provide voters information about political issues, party positions, and even advise on which party to vote for. However, no previous study explores whether off-the-shelf LLMs could be used as voting advice applications (VAAs) to improve voter-party congruence. In this article, we address this gap by examining how Gemini 3 Flash advises a sample of 6,022 German survey respondents on which party to vote for, based on their policy preferences and priorities alone. In brief, we find that for most respondents, following the LLM's advice would benefit voter-party policy alignment (i.e. congruence), with a significantly stronger remedial effect among voters with low levels of political interest and formal education. However, our analysis also reveals concerning biases in the LLM's recommendations. For instance, the LLM suggested voting for the AfD at approximately 1.5 times the frequency of a standard salience-weighted proximity model. In addition, the LLM hardly ever advised voting for either Die Linke or the BSW. We conclude that while LLMs can approximate the behaviour of VAAs, users should be aware that the LLM's recommendations are still biased in ways that are extremely difficult to trace.",
-      "published": "2026-11-18T16:16:54Z",
-      "updated": "2026-11-19T09:39:01Z",
-      "categories": [
-        "cs.CY"
-      ],
-      "pdfUrl": "https://arxiv.org/pdf/2611.24684v2",
-      "absUrl": "https://arxiv.org/abs/2611.24684v2",
       "industrySource": ""
     }
   ]
